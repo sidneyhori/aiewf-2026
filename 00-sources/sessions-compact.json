@@ -1,0 +1,4472 @@
+[
+{
+"title": "From Vibes to Production: Evaluating and Shipping AI Agents That Work 101",
+"speakers": [
+"Laurie Voss"
+],
+"track": "Track 1",
+"room": "Track 1"
+},
+{
+"title": "AI on Your Lakehouse: Context Comes in Shapes, Not Queries",
+"speakers": [
+"Zach Blumenfeld"
+],
+"track": "Track 2",
+"room": "Track 2"
+},
+{
+"title": "Cooking with Codex",
+"speakers": [
+"Charlie Guo",
+"Gabriel Chua"
+],
+"track": "Workshops Day 1",
+"room": "Track 3"
+},
+{
+"title": "The best SDLC is the one you build yourself: Why orchestration changes everything",
+"speakers": [
+"Shane Wolf",
+"Andrei Bocan"
+],
+"track": "Workshops Day 1",
+"room": "Track 4"
+},
+{
+"title": "AI Security Engineer Foundations + Certificate",
+"speakers": [
+"Javier Garza"
+],
+"track": "Workshops Day 1",
+"room": "Track 5"
+},
+{
+"title": "Total Recall: Agent Memory and Harness Engineering",
+"speakers": [
+"Ignacio Martinez"
+],
+"track": "Workshops Day 1",
+"room": "Track 6"
+},
+{
+"title": "Agents That Own Their Inference: Building Production AI Agents on Dedicated GPUs",
+"speakers": [
+"Du'an Lightfoot"
+],
+"room": "Track 7"
+},
+{
+"title": "Open-Source Inference Engineering for the Agentic Era",
+"speakers": [
+"Zain Hasan",
+"Yubo Wang",
+"Qingyang Wu",
+"Jue Wang"
+],
+"track": "Workshops Day 1",
+"room": "Track 8"
+},
+{
+"title": "Advanced workshop: Mastering AI Observability",
+"speakers": [
+"Doug Guthrie"
+],
+"room": "Track 9"
+},
+{
+"title": "Get Started with Models in Microsoft Foundry to Build AI Apps",
+"speakers": [
+"Pamela Fox"
+],
+"track": "Track M",
+"room": "Track M"
+},
+{
+"title": "Building self-learning loops for your agent",
+"speakers": [
+"Fuad Ali"
+],
+"track": "Posttraining & Midtraining",
+"room": "Track 1"
+},
+{
+"title": "RAG Needs a Map: Using GraphRAG to Retrieve Connected Context",
+"speakers": [
+"Nyah Macklin"
+],
+"track": "Track 2",
+"room": "Track 2"
+},
+{
+"title": "How I learned to stop worrying and love the sandbox",
+"speakers": [
+"Matt Brockman"
+],
+"track": "Workshops Day 1",
+"room": "Track 3"
+},
+{
+"title": "The model swap workshop",
+"speakers": [
+"Pamela Fox",
+"Arun Sekhar"
+],
+"track": "Workshops Day 1",
+"room": "Track 4"
+},
+{
+"title": "Teaching Agents to Search: Building Synthetic Training Pipelines with NVIDIA Data Designer",
+"speakers": [
+"Dhruv Nathawani"
+],
+"track": "Workshops Day 1",
+"room": "Track 5"
+},
+{
+"title": "Local LLMs and workstation agents: Part 1",
+"speakers": [
+"Ahmad Osman"
+],
+"track": "Workshops Day 1",
+"room": "Track 6"
+},
+{
+"title": "How to Build Quality Gates into Agentic Coding Workflows",
+"speakers": [
+"Nnenna Ndukwe"
+],
+"track": "Workshops Day 1",
+"room": "Track 7"
+},
+{
+"title": "What is an Inference Engine, Anyway?",
+"speakers": [
+"Charles Frye"
+],
+"track": "Workshops Day 1",
+"room": "Track 8"
+},
+{
+"title": "Agent Speedrun: Idea \u2192 Code \u2192 Deploy \u2192 Observe, Fix \u2192 Ship",
+"speakers": [
+"Elizabeth Fuentes Leone",
+"Sandhya Subramani"
+],
+"track": "Workshops Day 1",
+"room": "Track 9"
+},
+{
+"title": "From zero to deployed on Azure with AI agents",
+"speakers": [
+"Gustavo Cordido"
+],
+"track": "Track M",
+"room": "Track M"
+},
+{
+"title": "Evals in AI: A Deep Dive",
+"speakers": [
+"Tejas Kumar"
+],
+"track": "Workshops Day 1",
+"room": "Track 1"
+},
+{
+"title": "From approval loops to autonomous agents with Docker",
+"speakers": [
+"John Craft",
+"Dan Ndombe"
+],
+"track": "Workshops Day 1",
+"room": "Track 2"
+},
+{
+"title": "2 hr deep dive on LLM Inference at Scale \u2014 Part 1 of 2",
+"speakers": [
+"Harshul Jain",
+"Tanmay Sah"
+],
+"track": "Workshops Day 1",
+"room": "Track 3"
+},
+{
+"title": "Build the Right Thing: Product Engineering for Software Developers (Part 1)",
+"speakers": [
+"Kent C. Dodds"
+],
+"track": "Workshops Day 1",
+"room": "Track 4"
+},
+{
+"title": "From Zero to Leaderboard: Building an End-to-End AI Agent Evaluation Pipeline",
+"speakers": [
+"Wolfram Ravenwolf"
+],
+"track": "Workshops Day 1",
+"room": "Track 5"
+},
+{
+"title": "Local LLMs and workstation agents: Part 2",
+"speakers": [
+"Ahmad Osman"
+],
+"track": "Workshops Day 1",
+"room": "Track 6"
+},
+{
+"title": "Beyond RAG: Build a Relational Context Engine from Scratch",
+"speakers": [
+"Peter Werry"
+],
+"track": "Workshops Day 1",
+"room": "Track 7"
+},
+{
+"title": "Building AI Agents with Real-Time Web Data",
+"speakers": [
+"Yohan Raju"
+],
+"track": "Track 8",
+"room": "Track 8"
+},
+{
+"title": "Research to Reality with Google DeepMind",
+"speakers": [
+"Paige Bailey"
+],
+"track": "Workshops Day 1",
+"room": "Track 9"
+},
+{
+"title": "Let your agent cook: using skills to evaluate and improve your app",
+"speakers": [
+"Ankur Duggal"
+],
+"track": "Track 1",
+"room": "Track 1"
+},
+{
+"title": "2 hr deep dive on LLM Inference at Scale \u2014 Part 2 of 2",
+"speakers": [
+"Harshul Jain",
+"Tanmay Sah"
+],
+"track": "Workshops Day 1",
+"room": "Track 3"
+},
+{
+"title": "Build the Right Thing: Product Engineering for Software Developers \u2014 Part 2",
+"speakers": [
+"Kent C. Dodds"
+],
+"track": "Workshops Day 1",
+"room": "Track 4"
+},
+{
+"title": "Build a Platform, Unleash an Agent on it.... and Watch it Burn!",
+"speakers": [
+"Michael Forrester",
+"Whitney Lee"
+],
+"track": "Workshops Day 1",
+"room": "Track 5"
+},
+{
+"title": "SonarQube + OpenAI: Wiring Your Team for Agentic Development",
+"speakers": [
+"Killian Carlsen-Phelan"
+],
+"track": "Track 6",
+"room": "Track 6"
+},
+{
+"title": "How Reducto parsed the Epstein Files for the Viral JMail Project: The Secret Complexities of Document",
+"speakers": [
+"Palak Agarwal"
+],
+"room": "Track 7"
+},
+{
+"title": "Turning My Obsidian Vault Into a Local AI Engineer",
+"speakers": [
+"Filip Makraduli"
+],
+"track": "Workshops Day 1",
+"room": "Track 8"
+},
+{
+"title": "Continuously improving agents with Langfuse",
+"speakers": [
+"Lotte Verheyden",
+"Annabell Sch\u00e4fer"
+],
+"track": "Workshops Day 1",
+"room": "Track 9"
+},
+{
+"title": "From Vibes to Production: Evaluating and Shipping AI Agents That Work 201",
+"speakers": [
+"Laurie Voss"
+],
+"track": "Track 1",
+"room": "Track 1"
+},
+{
+"title": "The Data Context Layer: Why Data Engineering Agents Need More Than Code and Databases",
+"speakers": [
+"Yoni Michael",
+"Brandon Callender"
+],
+"track": "Track 2",
+"room": "Track 2"
+},
+{
+"title": "Special topics in Kernels, RL, Reward Hacking in Agents",
+"speakers": [
+"Daniel Han"
+],
+"track": "Workshops Day 1",
+"room": "Track 3"
+},
+{
+"title": "Burn your flags: How PayPal designs interactive CLI tools for agents",
+"speakers": [
+"Mark Lummus",
+"Navinkumar Patil"
+],
+"track": "Workshops Day 1",
+"room": "Track 4"
+},
+{
+"title": "AI Security Engineer Foundations + Certificate",
+"speakers": [
+"Micah Silverman"
+],
+"track": "Workshops Day 1",
+"room": "Track 5"
+},
+{
+"title": "Context Engineering in 2026: Compaction, Memory & Cost",
+"speakers": [
+"Louis-Fran\u00e7ois Bouchard",
+"Samridhi Vaid",
+"Omar Solano"
+],
+"room": "Track 6"
+},
+{
+"title": "Vector Isn't Enough: Hybrid Search & Retrieval for AI Engineers",
+"speakers": [
+"Jeff Vestal"
+],
+"track": "Track 7",
+"room": "Track 7"
+},
+{
+"title": "Build with Perception Agents",
+"speakers": [
+"Emile Baizel",
+"Shruti Arora"
+],
+"track": "Workshops Day 1",
+"room": "Track 8"
+},
+{
+"title": "Hands-on AutoResearch: Cracking OpenAI's Parameter Golf",
+"speakers": [
+"Zhengyao Jiang",
+"Dixing Xu",
+"Vayum Arora",
+"Dhruv Srikanth"
+],
+"track": "Workshops Day 1",
+"room": "Track 9"
+},
+{
+"title": "Observe, optimize and protect your hosted agents in Microsoft Foundry",
+"speakers": [
+"Pamela Fox"
+],
+"track": "Track M",
+"room": "Track M"
+},
+{
+"title": "The Autonomous Computer: Full-stack Infrastructure for Computer Use Agents",
+"speakers": [
+"Ang Li"
+],
+"track": "Workshops Day 1",
+"room": "Track 1"
+},
+{
+"title": "The Dark Arts of Skill Engineering",
+"speakers": [
+"Paul Bakaus"
+],
+"room": "Track 2"
+},
+{
+"title": "Hill-climbing Skills: How to Improve Agents Without Touching the Model",
+"speakers": [
+"Shubhankar Srivastava"
+],
+"track": "Workshops Day 1",
+"room": "Track 4"
+},
+{
+"title": "Agent Auth",
+"speakers": [
+"Bereket Habtemeskel",
+"Paola Estefania"
+],
+"track": "Workshops Day 1",
+"room": "Track 5"
+},
+{
+"title": "The Prime Intellect Stack",
+"speakers": [
+"Will Brown"
+],
+"track": "Workshops Day 1",
+"room": "Track 6"
+},
+{
+"title": "Lifestyles of the AI-Native: Voice-coding, agent skills, hooks and scheduled tasks",
+"speakers": [
+"Nick Nisi",
+"Zack Proser"
+],
+"track": "Workshops Day 1",
+"room": "Track 7"
+},
+{
+"title": "The Art and Science of Loopcraft with Pi (and friends)",
+"speakers": [
+"Joel Hooks"
+],
+"track": "Workshops Day 1",
+"room": "Track 8"
+},
+{
+"title": "Evolution of agentic surfaces",
+"speakers": [
+"Gagan Bhat",
+"Isabella Kai He"
+],
+"track": "Workshops Day 1",
+"room": "Track 9"
+},
+{
+"title": "Human Connection in the Age of AI",
+"speakers": [
+"Joyce Zhang",
+"Carole Robin, Ph.D."
+],
+"track": "Expo Stage 2",
+"room": "Expo Stage 2 NW"
+},
+{
+"title": "Expo Welcome Speech",
+"speakers": [
+"Sonar",
+"Extend AI"
+],
+"track": "Expo Stage 3",
+"room": "Expo Stage 3 SW"
+},
+{
+"title": "Runway AI Film Festival",
+"track": "Expo Stage 3",
+"room": "Expo Stage 3 SW"
+},
+{
+"title": "The Highest Loop",
+"speakers": [
+"swyx"
+],
+"track": "Software Factories",
+"room": "Main Stage"
+},
+{
+"title": "On AI and Knowledge",
+"speakers": [
+"Pablo Castro"
+],
+"track": "Software Factories",
+"room": "Main Stage"
+},
+{
+"title": "The Golden Age of AI Engineering",
+"speakers": [
+"Alexander Embiricos",
+"Romain Huet"
+],
+"track": "Software Factories",
+"room": "Main Stage"
+},
+{
+"title": "GLM-5.2: Frontier Intelligence, Open Weights.",
+"speakers": [
+"Zixuan Li"
+],
+"track": "Software Factories",
+"room": "Main Stage"
+},
+{
+"title": "Thom Wolf keynote",
+"speakers": [
+"Thom Wolf",
+"Olive Song"
+],
+"track": "Software Factories",
+"room": "Main Stage"
+},
+{
+"title": "Security Track intro",
+"speakers": [
+"Manoj Nair"
+],
+"track": "Software Factories",
+"room": "Main Stage"
+},
+{
+"title": "Getting the most out of Codex",
+"speakers": [
+"Jason Liu"
+],
+"track": "Software Factories",
+"room": "Main Stage"
+},
+{
+"title": "Security Firewall for Agents",
+"speakers": [
+"Ryan Dahl"
+],
+"track": "Claws & Personal Agents",
+"room": "Track 1"
+},
+{
+"title": "The State of Vision",
+"speakers": [
+"Joseph Nelson"
+],
+"track": "Vision & OCR",
+"room": "Track 2"
+},
+{
+"title": "Pinecone 2.0",
+"speakers": [
+"Edo Liberty"
+],
+"track": "Search & Retrieval",
+"room": "Track 3"
+},
+{
+"title": "Claude Managed Agents Workshop (Part 1)",
+"speakers": [
+"Priyanka Phatak",
+"Gabriel Cemaj"
+],
+"track": "Workshops Day 2",
+"room": "Track 4"
+},
+{
+"title": "Through the AI Fog: The architectural decision the next 24 months of agentic security depends on.",
+"speakers": [
+"Manoj Nair"
+],
+"track": "Security",
+"room": "Track 5"
+},
+{
+"title": "The New Primitives: Building AI-Native Software",
+"speakers": [
+"Kwindla Kramer"
+],
+"track": "Voice & Realtime AI",
+"room": "Track 6"
+},
+{
+"title": "Tokens In, Engagement Out: Training LLM-Recommenders",
+"speakers": [
+"Devansh Tandon"
+],
+"track": "LLM Recsys",
+"room": "Track 7"
+},
+{
+"title": "How Forward Deployed Engineering is done at Factory",
+"speakers": [
+"Eno Reyes"
+],
+"track": "Forward Deployed Engineering",
+"room": "Track 8"
+},
+{
+"title": "Data Quality is the Compute Multiplier",
+"speakers": [
+"Ari Morcos"
+],
+"track": "Data Quality",
+"room": "Track 9"
+},
+{
+"title": "Build agents fast with GitHub Copilot (from idea to working app)",
+"speakers": [
+"Idan Gazit"
+],
+"track": "Track M",
+"room": "Track M"
+},
+{
+"title": "Inside the AI economy: What Stripe\u2019s data reveals",
+"speakers": [
+"Nilofer Rajpurkar"
+],
+"track": "Agentic Commerce",
+"room": "Leadership 1"
+},
+{
+"title": "Governance Is the Real Bottleneck to AI ROI",
+"speakers": [
+"David Hsu"
+],
+"track": "Claws & Personal Agents",
+"room": "Leadership 2"
+},
+{
+"title": "Every AI company is accidentally building a bank.",
+"speakers": [
+"Dor Sasson"
+],
+"track": "Expo Stage NE",
+"room": "Expo Stage 1 NE"
+},
+{
+"title": "The Enterprise Agentic Gap: When Developer-Level AI Tools Hit Millions of Lines",
+"speakers": [
+"Dan Adler"
+],
+"room": "Expo Stage 2 NW"
+},
+{
+"title": "How PayPal Enterprise Payments handles agent-initiated payments across ChatGPT and Google AI Mode",
+"speakers": [
+"Sam Parsons"
+],
+"room": "Expo Stage 3 SW"
+},
+{
+"title": "Agentic Search for Coding Agents",
+"speakers": [
+"Jakub Hojsan"
+],
+"room": "Expo Stage 4 SE"
+},
+{
+"title": "Rise of the Software Factory",
+"speakers": [
+"Tereza T\u00ed\u017ekov\u00e1"
+],
+"track": "Software Factories",
+"room": "Main Stage"
+},
+{
+"title": "Your Agent Didn\u2019t Fail. Your Harness Did.",
+"speakers": [
+"Vinoth Govindarajan"
+],
+"track": "Claws & Personal Agents",
+"room": "Track 1"
+},
+{
+"title": "Building the Document Context Layer for AI Agents",
+"speakers": [
+"Jerry Liu"
+],
+"track": "Vision & OCR",
+"room": "Track 2"
+},
+{
+"title": "The unreasonable effectiveness of BM25 for agentic search",
+"speakers": [
+"Jo Kristian Bergum"
+],
+"track": "Search & Retrieval",
+"room": "Track 3"
+},
+{
+"title": "Claude Managed Agents workshop (Part 2)",
+"speakers": [
+"Priyanka Phatak",
+"Gabriel Cemaj"
+],
+"track": "Workshops Day 2",
+"room": "Track 4"
+},
+{
+"title": "Your LLM Stack Is a 2008 Database With Better Marketing: Why ML Security Is Dominated by Misconfiguration, Not Missing Features",
+"speakers": [
+"Lovina Dmello"
+],
+"track": "Security",
+"room": "Track 5"
+},
+{
+"title": "Speech-to-Speech Model Research at Google DeepMind",
+"speakers": [
+"Valeria Wu Fon",
+"Tom Ouyang"
+],
+"track": "Voice & Realtime AI",
+"room": "Track 6"
+},
+{
+"title": "Spotify LLM Recsys",
+"speakers": [
+"Jacqueline Wood",
+"Yves Raimond"
+],
+"track": "LLM Recsys",
+"room": "Track 7"
+},
+{
+"title": "How Forward Deployed Engineering is done at Cursor",
+"speakers": [
+"Pauline Brunet"
+],
+"track": "Forward Deployed Engineering",
+"room": "Track 8"
+},
+{
+"title": "The Messy Reality of Scale: Synthetic Data and Pre-Training at Poolside",
+"speakers": [
+"Robert McHardy",
+"Marah Abdin"
+],
+"track": "Data Quality",
+"room": "Track 9"
+},
+{
+"title": "Building the engine while flying the plane \u2014 launching the Figma MCP server",
+"speakers": [
+"Jesse Lumarie"
+],
+"track": "AI-Native Enterprises",
+"room": "Leadership 1"
+},
+{
+"title": "Your Agent Evolved. Your Evals Didn't.",
+"speakers": [
+"Ameya Bhatawdekar"
+],
+"track": "AI Architects: Show my Workflow",
+"room": "Leadership 2"
+},
+{
+"title": "Give your coding agents the power of turbogrep!",
+"speakers": [
+"Owen Halpert"
+],
+"room": "Expo Stage 1 NE"
+},
+{
+"title": "Actionable Knowledge For Agents With Context Graphs",
+"speakers": [
+"Will Lyon"
+],
+"track": "Expo Stage 2",
+"room": "Expo Stage 2 NW"
+},
+{
+"title": "Frontier models for the hard parts, open weights for the rest",
+"room": "Expo Stage 3 SW"
+},
+{
+"title": "Agents, codebases, and teams: what it actually takes to ship together",
+"speakers": [
+"Aditya Khandelwal"
+],
+"room": "Expo Stage 4 SE"
+},
+{
+"title": "Orchestras, not Factories",
+"speakers": [
+"Charlie Holtz"
+],
+"track": "Software Factories",
+"room": "Main Stage"
+},
+{
+"title": "Everyone Gets A Software Company",
+"speakers": [
+"Benjamin Guo",
+"Rob Cheung"
+],
+"track": "Claws & Personal Agents",
+"room": "Track 1"
+},
+{
+"title": "Skill issue: stop deploying vision language models, use them with Skills to build e2e vision apps on edge",
+"speakers": [
+"Merve Noyan"
+],
+"track": "Vision & OCR",
+"room": "Track 2"
+},
+{
+"title": "The Search Engine for the Agentic Web",
+"speakers": [
+"Will Bryk"
+],
+"track": "Search & Retrieval",
+"room": "Track 3"
+},
+{
+"title": "Claude Managed Agents workshop (Part 3)",
+"speakers": [
+"Priyanka Phatak",
+"Gabriel Cemaj"
+],
+"track": "Workshops Day 2",
+"room": "Track 4"
+},
+{
+"title": "We Gave an Agent Production Code Access and Then Tried to Sleep at Night",
+"speakers": [
+"Moritz Johner"
+],
+"track": "Security",
+"room": "Track 5"
+},
+{
+"title": "Voice Agents Can Just Do Things",
+"speakers": [
+"Charlie Guo"
+],
+"track": "Voice & Realtime AI",
+"room": "Track 6"
+},
+{
+"title": "LLM Recsys at DoorDash",
+"speakers": [
+"Raghav Saboo"
+],
+"track": "LLM Recsys",
+"room": "Track 7"
+},
+{
+"title": "AI tools for Forward Deployed Engineering",
+"speakers": [
+"Vasuman Moza"
+],
+"track": "Forward Deployed Engineering",
+"room": "Track 8"
+},
+{
+"title": "Rethinking Environments for Long Horizon Work",
+"speakers": [
+"Rayan Garg"
+],
+"track": "Data Quality",
+"room": "Track 9"
+},
+{
+"title": "Use Copilot across CLI, dev, and cloud workflows to move faster end-to-end",
+"speakers": [
+"Pamela Fox"
+],
+"track": "Track M",
+"room": "Track M"
+},
+{
+"title": "Agentic SDLC at Uber: Building Blocks for Uber's Software Factory",
+"speakers": [
+"Uday Kiran Medisetty",
+"Adam Huda"
+],
+"track": "AI-Native Enterprises",
+"room": "Leadership 1"
+},
+{
+"title": "The Last Human Code Review: Building Trust in AI-Generated Code",
+"speakers": [
+"Itamar Friedman"
+],
+"track": "AI Architects: Show my Workflow",
+"room": "Leadership 2"
+},
+{
+"title": "Agentic vs. Vector Search: An Eval-Driven Approach to Coding Agent Performance",
+"speakers": [
+"Jess Wang"
+],
+"room": "Expo Stage 2 NW"
+},
+{
+"title": "Agents Don't Have Coworkers, They Have Hostages",
+"speakers": [
+"Gabriel Martinez"
+],
+"room": "Expo Stage 3 SW"
+},
+{
+"title": "Would your AI agent get the job? A performance review framework for enterprise agents",
+"speakers": [
+"Andreea Ple\u015fea",
+"Dan B\u0103l\u0103ceanu"
+],
+"room": "Expo Stage 4 SE"
+},
+{
+"title": "What we learned by analyzing 1M AI-generated PRs",
+"speakers": [
+"Daksh Gupta"
+],
+"track": "Software Factories",
+"room": "Main Stage"
+},
+{
+"title": "Tethered: Our Agents Are Us",
+"speakers": [
+"Shu Fang"
+],
+"track": "Claws & Personal Agents",
+"room": "Track 1"
+},
+{
+"title": "Modality Misalignment and Originality Attribution in Short-Form Video: A Multi-Agent Approach at Platform Scale",
+"speakers": [
+"Aditya Gautam"
+],
+"track": "Vision & OCR",
+"room": "Track 2"
+},
+{
+"title": "Rebuilding the web for agents",
+"speakers": [
+"Liad Yosef"
+],
+"track": "Search & Retrieval",
+"room": "Track 3"
+},
+{
+"title": "Claude Managed Agents workshop (Part 4)",
+"speakers": [
+"Priyanka Phatak",
+"Gabriel Cemaj"
+],
+"track": "Workshops Day 2",
+"room": "Track 4"
+},
+{
+"title": "Agentic Development Security",
+"speakers": [
+"Ezra Tanzer"
+],
+"track": "Security",
+"room": "Track 5"
+},
+{
+"title": "Your Voice Agent is Just a Walkie-Talkie",
+"speakers": [
+"Neil Zeghidour"
+],
+"track": "Claws & Personal Agents",
+"room": "Track 6"
+},
+{
+"title": "Open Q&A: LLM Recsys",
+"speakers": [
+"Devansh Tandon"
+],
+"track": "LLM Recsys",
+"room": "Track 7"
+},
+{
+"title": "How Forward Deployed Engineering is done at Cognition",
+"speakers": [
+"Jia Wu"
+],
+"track": "Forward Deployed Engineering",
+"room": "Track 8"
+},
+{
+"title": "Bugcrowd posttraining talk",
+"speakers": [
+"David Brumley"
+],
+"track": "Posttraining & Midtraining",
+"room": "Track 9"
+},
+{
+"title": "Scaling Code Quality: Building uReview, Uber\u2019s Multi-Agent Code Review Engine",
+"speakers": [
+"Will Bond",
+"Ameya Ketkar"
+],
+"track": "AI-Native Enterprises",
+"room": "Leadership 1"
+},
+{
+"title": "Prototyping as Leadership: How a CTO Ships with AI Agents",
+"speakers": [
+"Hursh Agrawal"
+],
+"track": "AI Architects: Show my Workflow",
+"room": "Leadership 2"
+},
+{
+"title": "Your Agent Is Lying to You About Whether It Worked",
+"speakers": [
+"Dat Ngo"
+],
+"room": "Expo Stage 1 NE"
+},
+{
+"title": "Why building building agent quality platforms is hard.",
+"speakers": [
+"Hossein Niazmandi"
+],
+"room": "Expo Stage 2 NW"
+},
+{
+"title": "Can LLMs write fast multi-GPU kernels? We built a benchmark to find out.",
+"speakers": [
+"Simran Arora"
+],
+"room": "Expo Stage 3 SW"
+},
+{
+"title": "Self-Improving Agents That Teach the Company Back",
+"speakers": [
+"Rafal Wilinski"
+],
+"room": "Expo Stage 4 SE"
+},
+{
+"title": "Get Out of the Model's Way",
+"speakers": [
+"Kevin Hou"
+],
+"track": "Software Factories",
+"room": "Main Stage"
+},
+{
+"title": "Agents' next frontier: agent-to-agent and network effects",
+"speakers": [
+"Jean-Denis Greze"
+],
+"track": "Claws & Personal Agents",
+"room": "Track 1"
+},
+{
+"title": "From Ingestion to Agents: How Leading AI Teams Build on Document Intelligence",
+"speakers": [
+"Adit Abraham"
+],
+"track": "Vision & OCR",
+"room": "Track 2"
+},
+{
+"title": "If we want them to do Knowledge Work, we need to design Knowledge Agents",
+"speakers": [
+"Benjamin Clavi\u00e9"
+],
+"track": "Search & Retrieval",
+"room": "Track 3"
+},
+{
+"title": "Everybody Gets a Digital Clone! (Part 1 of 3)",
+"speakers": [
+"Neil Zeghidour"
+],
+"track": "Workshops Day 2",
+"room": "Track 4"
+},
+{
+"title": "Using LLMs to Secure Source Code",
+"speakers": [
+"Eugene Yan"
+],
+"track": "Security",
+"room": "Track 5"
+},
+{
+"title": "Tolan: Voice-First AI Companion",
+"speakers": [
+"Paula Dozsa"
+],
+"track": "Voice & Realtime AI",
+"room": "Track 6"
+},
+{
+"title": "From approval loops to autonomous agents with Docker pt1",
+"speakers": [
+"John Craft"
+],
+"track": "LLM Recsys",
+"room": "Track 7"
+},
+{
+"title": "The Dirty Secret of Forward Deployed Engineering",
+"speakers": [
+"Natalie Meurer"
+],
+"track": "Forward Deployed Engineering",
+"room": "Track 8"
+},
+{
+"title": "The Base Model is Dead",
+"speakers": [
+"Varun Singh"
+],
+"track": "Data Quality",
+"room": "Track 9"
+},
+{
+"title": "Modernize CI/CD using agent-assisted workflows that reduce manual debugging",
+"speakers": [
+"Salil Subbakrishna"
+],
+"track": "Track M",
+"room": "Track M"
+},
+{
+"title": "Spin at the Gate Until Green: The Engineering Primitives Behind Self-Driving Codebases",
+"speakers": [
+"Andrew Orobator"
+],
+"track": "Software Factories",
+"room": "Leadership 1"
+},
+{
+"title": "Serving 2 Million Models Without Melting: Scaling the Hugging Face Hub",
+"speakers": [
+"Arek Borucki"
+],
+"track": "AI Architects: Show my Workflow",
+"room": "Leadership 2"
+},
+{
+"title": "Every Agent, Everywhere, All at Once",
+"speakers": [
+"Vlad Luzin"
+],
+"room": "Expo Stage 1 NE"
+},
+{
+"title": "Designing Evals That Earn User Trust",
+"speakers": [
+"Felipe Blanes"
+],
+"room": "Expo Stage 3 SW"
+},
+{
+"title": "Stop prompting",
+"speakers": [
+"Greg Pstrucha"
+],
+"track": "Expo Stage 4",
+"room": "Expo Stage 4 SE"
+},
+{
+"title": "Self-Improving software factories: The new open source model\"",
+"speakers": [
+"Zach Lloyd"
+],
+"track": "Software Factories",
+"room": "Main Stage"
+},
+{
+"title": "Claude for long-horizon tasks",
+"speakers": [
+"Lance Martin"
+],
+"track": "Claws & Personal Agents",
+"room": "Track 1"
+},
+{
+"title": "The Best Models Still Reason Like Toddlers",
+"speakers": [
+"Andrew Dai"
+],
+"track": "Vision & OCR",
+"room": "Track 2"
+},
+{
+"title": "Your Agreements Are a Database You Can't Query. We're Fixing That",
+"speakers": [
+"Hiral Shah",
+"Sean Sodha"
+],
+"track": "Search & Retrieval",
+"room": "Track 3"
+},
+{
+"title": "Everybody Gets a Digital Clone! (Part 2 of 3)",
+"speakers": [
+"Neil Zeghidour"
+],
+"track": "Workshops Day 2",
+"room": "Track 4"
+},
+{
+"title": "Dual-Surface Architecture: Serving Humans and Agents from the Same Tool Layer",
+"speakers": [
+"Ethan (Jung Min) Cha"
+],
+"track": "Security",
+"room": "Track 5"
+},
+{
+"title": "5 Voice Agent Failure Modes You'll Hit in Week One",
+"speakers": [
+"Venky B",
+"Vyas A"
+],
+"track": "Voice & Realtime AI",
+"room": "Track 6"
+},
+{
+"title": "From approval loops to autonomous agents with Docker pt2",
+"speakers": [
+"John Craft"
+],
+"track": "LLM Recsys",
+"room": "Track 7"
+},
+{
+"title": "How Forward Deployed Engineering is done at Decagon",
+"speakers": [
+"Sunny Rekhi"
+],
+"track": "Forward Deployed Engineering",
+"room": "Track 8"
+},
+{
+"title": "Ending AI Slop",
+"speakers": [
+"Thais Castello Branco"
+],
+"track": "Data Quality",
+"room": "Track 9"
+},
+{
+"title": "AI Evals Platform for Cross-Functional Teams at Scale",
+"speakers": [
+"Nachiket Paranjape",
+"Swaroop Chitlur Haridas"
+],
+"track": "AI-Native Enterprises",
+"room": "Leadership 1"
+},
+{
+"title": "IT Admin for the AI Workforce: Why Your AI Agents Will Need Their Own IT Department",
+"speakers": [
+"Sarthak Aggarwal"
+],
+"track": "AI Architects: Show my Workflow",
+"room": "Leadership 2"
+},
+{
+"title": "Who Approved That MCP Server? Governing the Tool Layer",
+"speakers": [
+"Jim Clark"
+],
+"room": "Expo Stage 1 NE"
+},
+{
+"title": "Voice Agents Are Mostly Invisible. Here's How to See Them.",
+"speakers": [
+"Fuad Ali"
+],
+"room": "Expo Stage 2 NW"
+},
+{
+"title": "what we learned by analyzing 1M AI generated PRs",
+"room": "Expo Stage 3 SW"
+},
+{
+"title": "Deploying browser agents at scale",
+"speakers": [
+"Derek Meegan"
+],
+"room": "Expo Stage 4 SE"
+},
+{
+"title": "We're the bottleneck, but we don't have to be",
+"speakers": [
+"Ido Salomon"
+],
+"track": "Software Factories",
+"room": "Main Stage"
+},
+{
+"title": "From coding to Knowledge work agents",
+"speakers": [
+"Karan Vaidya"
+],
+"track": "Claws & Personal Agents",
+"room": "Track 1"
+},
+{
+"title": "You\u2019re Not Thinking Big Enough: Rebuilding Food Systems from First Principles with AI Agents",
+"speakers": [
+"Cody Menefee"
+],
+"track": "Vision & OCR",
+"room": "Track 2"
+},
+{
+"title": "How to Connect AI to Billions of Legal Documents",
+"speakers": [
+"Simon Eskildsen",
+"Jacob Lauritzen"
+],
+"track": "Search & Retrieval",
+"room": "Track 3"
+},
+{
+"title": "Everybody Gets a Digital Clone! (Part 3 of 3)",
+"speakers": [
+"Neil Zeghidour"
+],
+"track": "Workshops Day 2",
+"room": "Track 4"
+},
+{
+"title": "Agentic Security: Permissions, Provenance, and the Agent Supply Chain",
+"speakers": [
+"Steve Yegge"
+],
+"track": "Security",
+"room": "Track 5"
+},
+{
+"title": "I Monitored Crime Audio. Voice Agents Scare Me More.",
+"speakers": [
+"Sumanyu Sharma"
+],
+"track": "Voice & Realtime AI",
+"room": "Track 6"
+},
+{
+"title": "From approval loops to autonomous agents with Docker pt3",
+"speakers": [
+"John Craft"
+],
+"track": "LLM Recsys",
+"room": "Track 7"
+},
+{
+"title": "How Forward Deployed Engineering is done at Ramp",
+"speakers": [
+"Leo Mehr"
+],
+"track": "Forward Deployed Engineering",
+"room": "Track 8"
+},
+{
+"title": "Scaling to Long-Horizons: Algorithms, Environments, Compute",
+"speakers": [
+"Ross Taylor",
+"Chengxi Taylor"
+],
+"track": "Data Quality",
+"room": "Track 9"
+},
+{
+"title": "Using AI tools to teach old apps new tricks",
+"speakers": [
+"Maria Bledsoe"
+],
+"track": "Track M",
+"room": "Track M"
+},
+{
+"title": "Productionizing LLM Gateways: Architecture, Tradeoffs, and Hard Lessons from the Trenches",
+"speakers": [
+"Kanish Manuja"
+],
+"track": "AI-Native Enterprises",
+"room": "Leadership 1"
+},
+{
+"title": "The Era of Compound Engineering",
+"speakers": [
+"Kieran Klaassen"
+],
+"track": "AI Architects: Show my Workflow",
+"room": "Leadership 2"
+},
+{
+"title": "Beyond Golden Signals: Monitoring in the Age of GenAI",
+"speakers": [
+"Marina Petzel"
+],
+"room": "Expo Stage 1 NE"
+},
+{
+"title": "Build agents fast with GitHub Copilot (from idea to working app)",
+"speakers": [
+"Idan Gazit"
+],
+"track": "Expo Stage 2",
+"room": "Expo Stage 2 NW"
+},
+{
+"title": "Building agents is trivial now, context is the next frontier",
+"speakers": [
+"Jeff Ng"
+],
+"room": "Expo Stage 3 SW"
+},
+{
+"title": "Continuous Engineering: Software Development for the Age of Agents",
+"room": "Expo Stage 4 SE"
+},
+{
+"title": "Notion's Token Town",
+"speakers": [
+"Sarah Sachs"
+],
+"track": "Software Factories",
+"room": "Main Stage"
+},
+{
+"title": "Your company brain will leak secrets. Here's how we stopped it for big banks and ourselves.",
+"speakers": [
+"Tanmai Gopal"
+],
+"track": "Claws & Personal Agents",
+"room": "Track 1"
+},
+{
+"title": "From VLM/VLA's to Embodied Agents",
+"speakers": [
+"Armen Aghajanyan"
+],
+"track": "Vision & OCR",
+"room": "Track 2"
+},
+{
+"title": "Where RL Will Take Search",
+"speakers": [
+"Maximilian-David Rumpf",
+"Lotte Seifert"
+],
+"track": "Search & Retrieval",
+"room": "Track 3"
+},
+{
+"title": "Setting Yourself Up for Success \u2014 Part 1",
+"speakers": [
+"Jason Liu"
+],
+"track": "Workshops Day 2",
+"room": "Track 4"
+},
+{
+"title": "It's 10pm. Do You Know Where Your Agents Are?",
+"speakers": [
+"Kim Maida"
+],
+"track": "Security",
+"room": "Track 5"
+},
+{
+"title": "Realtime Voice Agents with Frontier Intelligence",
+"speakers": [
+"Bohan Li"
+],
+"track": "Voice & Realtime AI",
+"room": "Track 6"
+},
+{
+"title": "From approval loops to autonomous agents with Docker pt4",
+"speakers": [
+"John Craft"
+],
+"track": "LLM Recsys",
+"room": "Track 7"
+},
+{
+"title": "Forward Deployed Engineering 101",
+"speakers": [
+"Kevin Bai"
+],
+"track": "Forward Deployed Engineering",
+"room": "Track 8"
+},
+{
+"title": "When Will The Benchmaxxing Plague End?",
+"speakers": [
+"Nick Heiner"
+],
+"track": "AI Architects: Show my Workflow",
+"room": "Track 9"
+},
+{
+"title": "From AI-Assisted to AI-Native: Building a Frontier Development Team",
+"speakers": [
+"Clare Liguori"
+],
+"track": "AI-Native Enterprises",
+"room": "Leadership 1"
+},
+{
+"title": "How I automate my own job at Hugging Face using agents",
+"speakers": [
+"Niels Rogge"
+],
+"track": "AI Architects: Show my Workflow",
+"room": "Leadership 2"
+},
+{
+"title": "6 Pillars of an Agentic Harness That Fixes Production Incidents",
+"speakers": [
+"Varun Krovvidi"
+],
+"room": "Expo Stage 1 NE"
+},
+{
+"title": "Video Discovery for Agentic World-Model Training",
+"speakers": [
+"Rafael Levi"
+],
+"room": "Expo Stage 2 NW"
+},
+{
+"title": "Self-Driving Production: AI Wrote your Code. AI Should Fix It, Too",
+"room": "Expo Stage 4 SE"
+},
+{
+"title": "fighting slop with slop",
+"speakers": [
+"Vaibhav Gupta"
+],
+"track": "Software Factories",
+"room": "Main Stage"
+},
+{
+"title": "Every Harness Will Become A Claw",
+"speakers": [
+"Sam Bhagwat"
+],
+"track": "Claws & Personal Agents",
+"room": "Track 1"
+},
+{
+"title": "From Scratch to SOTA: Training a 3B State-Space Vision Model for 1.4 Billion People",
+"speakers": [
+"Krishna Prasad Srinivasan"
+],
+"track": "Vision & OCR",
+"room": "Track 2"
+},
+{
+"title": "Stop Chunking Like It's 2022",
+"speakers": [
+"Yuval Belfer",
+"Niv Granot"
+],
+"track": "Search & Retrieval",
+"room": "Track 3"
+},
+{
+"title": "Setting Yourself Up for Success \u2014 Part 2",
+"speakers": [
+"Jason Liu"
+],
+"track": "Workshops Day 2",
+"room": "Track 4"
+},
+{
+"title": "AI\u2019s Jurassic Park Period",
+"speakers": [
+"Aaron Stanley"
+],
+"track": "Security",
+"room": "Track 5"
+},
+{
+"title": "\"My name is... my name is...\": A Linguistic Map for Building and Debugging Voice Agents",
+"speakers": [
+"Midam Kim"
+],
+"track": "Voice & Realtime AI",
+"room": "Track 6"
+},
+{
+"title": "From approval loops to autonomous agents with Docker pt5",
+"speakers": [
+"John Craft"
+],
+"track": "LLM Recsys",
+"room": "Track 7"
+},
+{
+"title": "How Forward Deployed Engineering is done at Kepler",
+"speakers": [
+"Vinoo Ganesh"
+],
+"track": "Forward Deployed Engineering",
+"room": "Track 8"
+},
+{
+"title": "Building Worlds for Models",
+"speakers": [
+"Nicolai Ouporov"
+],
+"track": "Data Quality",
+"room": "Track 9"
+},
+{
+"title": "Surviving Your Own Velocity: How VS Code Ships Weekly with 40 People",
+"speakers": [
+"Harald Kirschner"
+],
+"track": "Track M",
+"room": "Track M"
+},
+{
+"title": "How to Get Your Org to Adopt Coding Agents (Without Shipping Garbage)",
+"speakers": [
+"Eyal Blum"
+],
+"track": "AI-Native Enterprises",
+"room": "Leadership 1"
+},
+{
+"title": "Your Fine-Tuned Model Is Tech Debt: A 50x ROI House of Cards",
+"speakers": [
+"Dan Bjornn"
+],
+"track": "AI Architects: Show my Workflow",
+"room": "Leadership 2"
+},
+{
+"title": "Can Your Agent Hear You Now?",
+"speakers": [
+"Thor \u96f7\u795e Schaeff"
+],
+"track": "Expo Stage 3",
+"room": "Expo Stage 1 NE"
+},
+{
+"title": "From Context to Memory: Your Agents Need a Real Memory Layer",
+"speakers": [
+"Anders Swanson"
+],
+"room": "Expo Stage 2 NW"
+},
+{
+"title": "Running a 20T-Token Data Pipeline: Infrastructure Lessons from Production",
+"speakers": [
+"Bogdan Gaza"
+],
+"room": "Expo Stage 3 SW"
+},
+{
+"title": "From raw documents to AI-ready data",
+"speakers": [
+"Leo Platzer"
+],
+"room": "Expo Stage 4 SE"
+},
+{
+"title": "Loop Engineering from first principles",
+"speakers": [
+"Kyle Mistele"
+],
+"track": "Software Factories",
+"room": "Main Stage"
+},
+{
+"title": "Gadgets: Personal app vibe coding that is actually safe",
+"speakers": [
+"Kenton Varda"
+],
+"track": "Software Factories",
+"room": "Track 1"
+},
+{
+"title": "Setting Yourself Up for Success \u2014 Part 3",
+"speakers": [
+"Jason Liu"
+],
+"track": "Workshops Day 2",
+"room": "Track 4"
+},
+{
+"title": "Secure Cloud Compute",
+"speakers": [
+"Ethan Sutin"
+],
+"track": "Security",
+"room": "Track 5"
+},
+{
+"title": "Act, Confirm, or Stop? Smarter behavior for AI assistants, wearables & robots",
+"speakers": [
+"Amit Desai"
+],
+"track": "Voice & Realtime AI",
+"room": "Track 6"
+},
+{
+"title": "Data and Environment Curation for Post-training LLMs",
+"speakers": [
+"Mahesh Sathiamoorthy"
+],
+"track": "Data Quality",
+"room": "Track 9"
+},
+{
+"title": "Unlock Agent Autonomy: The Runtime for AI-Native Systems",
+"speakers": [
+"Tushar Jain"
+],
+"track": "AI Architects: Show my Workflow",
+"room": "Leadership 2"
+},
+{
+"title": "How We Built the Airbyte Agent MCP Server and CLI",
+"speakers": [
+"Pedro Lopez"
+],
+"track": "Expo Stage 1",
+"room": "Expo Stage 1 NE"
+},
+{
+"title": "From Chatbots to Agents: How Reducto builds for Agent Experience to Enable Real Work",
+"speakers": [
+"Abhi Arya"
+],
+"room": "Expo Stage 2 NW"
+},
+{
+"title": "Towards Reliable Financial Agents: How a 4B Model Outsmarted a 235B Giant",
+"speakers": [
+"Charlie Dickens"
+],
+"room": "Expo Stage 3 SW"
+},
+{
+"title": "AI Enablement at Automattic: How a Remote Company Builds AI Fluency",
+"speakers": [
+"Em Shreve"
+],
+"room": "Expo Stage 4 SE"
+},
+{
+"title": "Harness Engineering is not Enough: Why Software Factories Fail",
+"speakers": [
+"Dex Horthy"
+],
+"track": "Software Factories",
+"room": "Main Stage"
+},
+{
+"title": "In Code They Act, In Proof We Trust",
+"speakers": [
+"Erik Meijer"
+],
+"track": "Harness Engineering",
+"room": "Main Stage"
+},
+{
+"title": "Recursive Model Improvement",
+"speakers": [
+"Lee Robinson"
+],
+"track": "Software Factories",
+"room": "Main Stage"
+},
+{
+"title": "Field Guide to Fable",
+"speakers": [
+"Thariq Shihipar"
+],
+"track": "Autoresearch",
+"room": "Main Stage"
+},
+{
+"title": "In the Land of AI Agents, the Verifiers Are King",
+"speakers": [
+"Tariq Shaukat"
+],
+"track": "Software Factories",
+"room": "Main Stage"
+},
+{
+"title": "Perception Agents",
+"speakers": [
+"Antje Barth"
+],
+"track": "Autoresearch",
+"room": "Main Stage"
+},
+{
+"title": "Research to Reality with Google DeepMind",
+"speakers": [
+"Benoit Schillings"
+],
+"track": "Autoresearch",
+"room": "Main Stage"
+},
+{
+"title": "Evals Track Intro",
+"speakers": [
+"Laurie Voss",
+"Aparna Dhinakaran"
+],
+"track": "Autoresearch",
+"room": "Main Stage"
+},
+{
+"title": "First Steps Toward Automated AI Research",
+"speakers": [
+"Richard Socher"
+],
+"track": "Autoresearch",
+"room": "Main Stage"
+},
+{
+"title": "Don\u2019t build agents, build environments",
+"speakers": [
+"Adam Azzam"
+],
+"track": "Sandbox & Platform Engineering",
+"room": "Track 1"
+},
+{
+"title": "Building the simulation infrastructure for practical world model use",
+"speakers": [
+"Christopher Manning"
+],
+"track": "Robotics & World Models",
+"room": "Track 2"
+},
+{
+"title": "Beyond Static Intelligence: Evaluating Continual Learning",
+"speakers": [
+"Parth Asawa"
+],
+"track": "Memory & Continual Learning",
+"room": "Track 3"
+},
+{
+"title": "Build realtime multimodal agents with Gemini Live",
+"speakers": [
+"Thor \u96f7\u795e Schaeff"
+],
+"track": "Workshops Day 2",
+"room": "Track 4"
+},
+{
+"title": "Vending-Bench: Long-Horizon Agent Evals for a Simulated Vending Business",
+"speakers": [
+"Lukas Petersson"
+],
+"track": "Evals",
+"room": "Track 5"
+},
+{
+"title": "Understanding is the new bottleneck",
+"speakers": [
+"Geoffrey Litt"
+],
+"track": "Design Engineering",
+"room": "Track 6"
+},
+{
+"title": "Computer-use models will agentify the web, not APIs",
+"speakers": [
+"Dhruv Batra"
+],
+"track": "Computer Use",
+"room": "Track 7"
+},
+{
+"title": "Build-Time vs. Run-Time: Why Your Dev Tools Will Fail in Production",
+"speakers": [
+"Averi Kitsch",
+"Prerna Kakkar"
+],
+"track": "Context Engineering",
+"room": "Track 8"
+},
+{
+"title": "What's next after RLHF?",
+"speakers": [
+"Diogo Almeida"
+],
+"track": "Posttraining & Midtraining",
+"room": "Track 9"
+},
+{
+"title": "From framework to runtime: running agents with Foundry Agent Service",
+"speakers": [
+"Tina Manghnani",
+"Keiji Kanazawa"
+],
+"track": "Track M",
+"room": "Track M"
+},
+{
+"title": "How do you diffuse AI into the real world?",
+"speakers": [
+"Varun Shenoy"
+],
+"track": "AI-Native Enterprises",
+"room": "Leadership 1"
+},
+{
+"title": "The Z/L Continuum: Should AI Engineers Still Read Code?",
+"speakers": [
+"Alex Volkov"
+],
+"track": "AI Architects: Tokenmaxxing",
+"room": "Leadership 2"
+},
+{
+"title": "AI Engineering & Governance 2026 Trends",
+"speakers": [
+"Wallon Walusayi"
+],
+"track": "Expo Stage 2",
+"room": "Expo Stage 2 NW"
+},
+{
+"title": "Why AI Didn't Actually Make You Ship Faster",
+"speakers": [
+"Gabriel Spencer-Harper"
+],
+"track": "Expo Stage 3",
+"room": "Expo Stage 3 SW"
+},
+{
+"title": "Redesigning how software gets built",
+"speakers": [
+"TBD \u2014 Sonar"
+],
+"track": "Expo Stage 4",
+"room": "Expo Stage 4 SE"
+},
+{
+"title": "Tokenomics: From AI Spend to AI Value",
+"speakers": [
+"Martin Harrysson",
+"Matt Linderman",
+"Prakhar Dixit"
+],
+"track": "CTO Circle",
+"room": "Leadership Lounge"
+},
+{
+"title": "Autoresearch for Dense Retrieval: Test-Time Compute with Frozen Embedding Models",
+"speakers": [
+"Han Xiao"
+],
+"track": "Autoresearch",
+"room": "Main Stage"
+},
+{
+"title": "Letting the Interns Loose \u2014 How We Accelerated AI Adoption.",
+"speakers": [
+"Shashank Goyal"
+],
+"track": "Sandbox & Platform Engineering",
+"room": "Track 1"
+},
+{
+"title": "Building the simulation infrastructure for practical world model use (Part 2)",
+"speakers": [
+"Christopher Manning"
+],
+"track": "Robotics & World Models",
+"room": "Track 2"
+},
+{
+"title": "Scaling up Continual Learning",
+"speakers": [
+"Ronak Malde"
+],
+"track": "Memory & Continual Learning",
+"room": "Track 3"
+},
+{
+"title": "Build realtime multimodal agents with Gemini Live (continued 2)",
+"speakers": [
+"Thor \u96f7\u795e Schaeff"
+],
+"track": "Workshops Day 2",
+"room": "Track 4"
+},
+{
+"title": "From Signal to PR: Anatomy of a Self-Improving Agent",
+"speakers": [
+"Jason Lopatecki"
+],
+"track": "Evals",
+"room": "Track 5"
+},
+{
+"title": "The Spatial Harness: Bringing Agents to the Canvas",
+"speakers": [
+"Max Drake"
+],
+"track": "Design Engineering",
+"room": "Track 6"
+},
+{
+"title": "Computer Use at the Edge of the Statistical Precipice",
+"speakers": [
+"Pierluca D'Oro"
+],
+"track": "Computer Use",
+"room": "Track 7"
+},
+{
+"title": "It\u2019s Tokens All The Way Down: How RLMs are Different",
+"speakers": [
+"Kevin Madura"
+],
+"track": "Context Engineering",
+"room": "Track 8"
+},
+{
+"title": "State of Data",
+"speakers": [
+"Sean Cai"
+],
+"track": "Posttraining & Midtraining",
+"room": "Track 9"
+},
+{
+"title": "How to avoid disaster when vibe-coding a billing engine",
+"speakers": [
+"Andrew Garvin"
+],
+"track": "AI-Native Enterprises",
+"room": "Leadership 1"
+},
+{
+"title": "Is Orchestration the Future?",
+"speakers": [
+"Vlad Luzin"
+],
+"track": "AI Architects: Tokenmaxxing",
+"room": "Leadership 2"
+},
+{
+"title": "Harnessing Agents: The Durable Runtime for Dynamic Workflows",
+"speakers": [
+"Viren Baraiya"
+],
+"room": "Expo Stage 1 NE"
+},
+{
+"title": "AI-Assisted Engineering: 5 Trends We're Seeing From 500+ Organizations",
+"speakers": [
+"Justin Reock"
+],
+"track": "Expo Stage 2",
+"room": "Expo Stage 2 NW"
+},
+{
+"title": "The Death of Keyword Search and the Rise of Agent-Readable Catalogs",
+"speakers": [
+"Nixon Dinh"
+],
+"track": "Expo Stage 3",
+"room": "Expo Stage 3 SW"
+},
+{
+"title": "FDE Playbook: Build an AI Support Agent and Give It a Voice",
+"speakers": [
+"Matt Lawler"
+],
+"track": "Expo Stage 4",
+"room": "Expo Stage 4 SE"
+},
+{
+"title": "Memory Harnesses for Long-Running Research Agents",
+"speakers": [
+"Stefania Druga"
+],
+"track": "Memory & Continual Learning",
+"room": "Main Stage"
+},
+{
+"title": "Kubernetes Is Not Your Sandbox",
+"speakers": [
+"Ivan Burazin"
+],
+"track": "Sandbox & Platform Engineering",
+"room": "Track 1"
+},
+{
+"title": "Commercial Grade-Robots for Real World Usage",
+"speakers": [
+"Jason Ma"
+],
+"track": "Robotics & World Models",
+"room": "Track 2"
+},
+{
+"title": "Scaling Compute on Context",
+"speakers": [
+"Jack Morris"
+],
+"track": "Memory & Continual Learning",
+"room": "Track 3"
+},
+{
+"title": "Build realtime multimodal agents with Gemini Live (continued 3)",
+"speakers": [
+"Thor \u96f7\u795e Schaeff"
+],
+"track": "Workshops Day 2",
+"room": "Track 4"
+},
+{
+"title": "Building Closed-Loop Evals for a Multimodal Agent at Uber Scale",
+"speakers": [
+"Soumya Gupta",
+"Jai Chopra"
+],
+"track": "Evals",
+"room": "Track 5"
+},
+{
+"title": "The Design-Code Roundtrip That Isn't",
+"speakers": [
+"Jonathan Gordon"
+],
+"track": "Design Engineering",
+"room": "Track 6"
+},
+{
+"title": "Bringing agents onto the world wide web",
+"speakers": [
+"Paul Klein IV"
+],
+"track": "Computer Use",
+"room": "Track 7"
+},
+{
+"title": "500 Skills, Zero Fine-Tuning: LinkedIn's Playbook for AI Agents That Actually Know Your Codebase",
+"speakers": [
+"Ajay Prakash"
+],
+"track": "Context Engineering",
+"room": "Track 8"
+},
+{
+"title": "Training Frontier Models to Out-Think Hackers",
+"speakers": [
+"Uri Rolls",
+"Thom Wolf"
+],
+"track": "Data Quality",
+"room": "Track 9"
+},
+{
+"title": "OpenAI, Anthropic, or agent frameworks: choose the right AI stack",
+"speakers": [
+"Arun Sekhar",
+"Pamela Fox"
+],
+"track": "Track M",
+"room": "Track M"
+},
+{
+"title": "Your Code Has Bugs. Lean4 Has Proofs. A Practical Guide to Formal Verification for Engineers",
+"speakers": [
+"Varun Pant"
+],
+"track": "AI-Native Enterprises",
+"room": "Leadership 1"
+},
+{
+"title": "How to Kill the Code Review",
+"speakers": [
+"Ankit Jain"
+],
+"track": "AI Architects: Tokenmaxxing",
+"room": "Leadership 2"
+},
+{
+"title": "Fault-Tolerant Training at Scale: Making Hardware Failures a Non-Event",
+"room": "Expo Stage 1 NE"
+},
+{
+"title": "How to generate mergeable code with a context engine",
+"speakers": [
+"Peter Werry"
+],
+"room": "Expo Stage 2 NW"
+},
+{
+"title": "AI agents don't read your policy docs. They hit your APIs.",
+"room": "Expo Stage 4 SE"
+},
+{
+"title": "\u00ab\u00a0the era of (auto) research\u00a0\u00bb",
+"speakers": [
+"Elie Bakouch"
+],
+"track": "Autoresearch",
+"room": "Main Stage"
+},
+{
+"title": "Your agent needs a sandbox, not a desert",
+"speakers": [
+"Samuel Colvin"
+],
+"track": "Sandbox & Platform Engineering",
+"room": "Track 1"
+},
+{
+"title": "Intelligence + Continual Learning = Expertise",
+"speakers": [
+"Yu Su"
+],
+"track": "Memory & Continual Learning",
+"room": "Track 3"
+},
+{
+"title": "Build realtime multimodal agents with Gemini Live (continued 4)",
+"speakers": [
+"Thor \u96f7\u795e Schaeff"
+],
+"track": "Workshops Day 3",
+"room": "Track 4"
+},
+{
+"title": "From Agent Traces to Agent Simulations: The next era of agent evaluation",
+"speakers": [
+"Rustem Feyzkhanov"
+],
+"track": "Evals",
+"room": "Track 5"
+},
+{
+"title": "Mousepower: agents that can\u2019t be measured, can\u2019t be managed.",
+"speakers": [
+"Maximillian Piras"
+],
+"track": "Design Engineering",
+"room": "Track 6"
+},
+{
+"title": "The Dark Arts of Web Automation: Teaching Agents to Use Websites Like Humans",
+"speakers": [
+"Corey Gallon"
+],
+"track": "Computer Use",
+"room": "Track 7"
+},
+{
+"title": "Your agents lack context: Here's how to fix \"You're absolutely right!\"",
+"speakers": [
+"Brandon Waselnuk"
+],
+"track": "Context Engineering",
+"room": "Track 8"
+},
+{
+"title": "Learning on the job: the future of post-training",
+"speakers": [
+"Raymond Feng"
+],
+"track": "Posttraining & Midtraining",
+"room": "Track 9"
+},
+{
+"title": "AI-Native Organisations runs on Skills: How to Extract, Structure, evaluate and Scale Them",
+"speakers": [
+"Imad Touil"
+],
+"track": "AI-Native Enterprises",
+"room": "Leadership 1"
+},
+{
+"title": "The Death of the Code Review",
+"speakers": [
+"Laurie Voss"
+],
+"track": "AI Architects: Tokenmaxxing",
+"room": "Leadership 2"
+},
+{
+"title": "Your agent architecture has a half-life of 6 months",
+"speakers": [
+"Dan Farrelly"
+],
+"room": "Expo Stage 1 NE"
+},
+{
+"title": "From Stateless to Stateful: Orchestrating Real-Time Voice & Messaging Agents with Twilio and Amazon Bedrock",
+"speakers": [
+"Rishab Kumar"
+],
+"room": "Expo Stage 2 NW"
+},
+{
+"title": "Harnessing Collective Agent Intelligence for Open Science",
+"speakers": [
+"James Zou"
+],
+"room": "Expo Stage 3 SW"
+},
+{
+"title": "Prompt, Memory, Weights: The Architecture Decisions Most AI Teams Make by Accident",
+"speakers": [
+"Anant Srivastava"
+],
+"track": "Context Engineering",
+"room": "Expo Stage 4 SE"
+},
+{
+"title": "Closing the Loop: An Autonomous AI Research Agent",
+"speakers": [
+"Tim Sweeney"
+],
+"track": "Autoresearch",
+"room": "Main Stage"
+},
+{
+"title": "From fork() to Fleet: Designing an Agent Sandbox Cloud Pt 1",
+"speakers": [
+"Abhishek Bhardwaj"
+],
+"track": "Sandbox & Platform Engineering",
+"room": "Track 1"
+},
+{
+"title": "Unitree: Building Mass Produced Humanoids",
+"speakers": [
+"XiangMing Sun"
+],
+"track": "Robotics & World Models",
+"room": "Track 2"
+},
+{
+"title": "Adaption Labs \u2014 Gradient-Free Continual Learning",
+"speakers": [
+"Sara Hooker"
+],
+"track": "Memory & Continual Learning",
+"room": "Track 3"
+},
+{
+"title": "The Agentic Power User's Playbook: Tips and Tricks for Swarm-Style Agentic Development",
+"speakers": [
+"John Lindquist"
+],
+"track": "Workshops Day 3",
+"room": "Track 4"
+},
+{
+"title": "Model Whisperers: How Evals and Prompts Shape Agent Behavior",
+"speakers": [
+"Chris Souza",
+"Preetika Bhateja",
+"Daniel Bump"
+],
+"track": "Evals",
+"room": "Track 5"
+},
+{
+"title": "Design at the Speed of Adjectives",
+"speakers": [
+"Paul Bakaus"
+],
+"track": "Design Engineering",
+"room": "Track 6"
+},
+{
+"title": "From RL to IRL",
+"speakers": [
+"Gaurav Mishra"
+],
+"track": "Computer Use",
+"room": "Track 7"
+},
+{
+"title": "How long can your skills be before your agent forgets what you told it?",
+"speakers": [
+"Laurie Voss"
+],
+"track": "Context Engineering",
+"room": "Track 8"
+},
+{
+"title": "Reinforcement Learning without Verifiable Rewards",
+"speakers": [
+"Will Brown"
+],
+"track": "Posttraining & Midtraining",
+"room": "Track 9"
+},
+{
+"title": "The Half Life of Agent Infrastructure",
+"speakers": [
+"Ben Kus"
+],
+"track": "AI-Native Enterprises",
+"room": "Leadership 1"
+},
+{
+"title": "Tokenmaxxing is the New \"Lines of Code\"",
+"speakers": [
+"Nicholas Arcolano"
+],
+"track": "AI Architects: Tokenmaxxing",
+"room": "Leadership 2"
+},
+{
+"title": "Surviving Your Own Velocity: How VS Code Ships Weekly with 40 People",
+"speakers": [
+"Harald Kirschner"
+],
+"track": "Expo Stage 2",
+"room": "Expo Stage 2 NW"
+},
+{
+"title": "Why Agents Should Have Their Own Sandbox",
+"speakers": [
+"Philipp Schmid"
+],
+"track": "Expo Stage 1",
+"room": "Expo Stage 3 SW"
+},
+{
+"title": "An AI Agent Became the #1 Contributor in OpenAI's Hiring Challenge",
+"speakers": [
+"Zhengyao Jiang"
+],
+"track": "Autoresearch",
+"room": "Main Stage"
+},
+{
+"title": "From fork() to Fleet: Designing an Agent Sandbox Cloud Pt2",
+"speakers": [
+"Abhishek Bhardwaj"
+],
+"track": "Sandbox & Platform Engineering",
+"room": "Track 1"
+},
+{
+"title": "Frontier Robotics Research",
+"speakers": [
+"Deepak Pathak"
+],
+"track": "Robotics & World Models",
+"room": "Track 2"
+},
+{
+"title": "Improving Agents is a Data Mining Problem",
+"speakers": [
+"Vivek Trivedy"
+],
+"track": "Memory & Continual Learning",
+"room": "Track 3"
+},
+{
+"title": "The Agentic Power User's Playbook: Tips and Tricks for Swarm-Style Agentic Development (continued 2)",
+"speakers": [
+"John Lindquist"
+],
+"track": "Workshops Day 3",
+"room": "Track 4"
+},
+{
+"title": "Evaling Video Slop",
+"speakers": [
+"Maor Bril"
+],
+"track": "Evals",
+"room": "Track 5"
+},
+{
+"title": "Training Taste",
+"speakers": [
+"Thais Castello Branco"
+],
+"track": "Design Engineering",
+"room": "Track 6"
+},
+{
+"title": "The Rise of CaaS: Context-as-a-Service for Agentic AI",
+"speakers": [
+"Omer Primor"
+],
+"track": "Computer Use",
+"room": "Track 7"
+},
+{
+"title": "WTF Is the Context Layer? The Missing Infrastructure for Production Agents",
+"speakers": [
+"Prukalpa Sankar"
+],
+"track": "Context Engineering",
+"room": "Track 8"
+},
+{
+"title": "Emulated: The data for fully autonomous software engineers and companies",
+"speakers": [
+"Joseph Wang"
+],
+"track": "Posttraining & Midtraining",
+"room": "Track 9"
+},
+{
+"title": "Guardians of the State: How We Built an Air-Gapped AI Fortress for Consumer Data",
+"speakers": [
+"Rachna Srivastava"
+],
+"track": "AI-Native Enterprises",
+"room": "Leadership 1"
+},
+{
+"title": "Engineering Agency out of the Happy Path",
+"speakers": [
+"Matthew Jewkes"
+],
+"track": "AI Architects: Tokenmaxxing",
+"room": "Leadership 2"
+},
+{
+"title": "Edge-Native AI: Building Ultra-Fast Agents and MCP Servers with Spin",
+"speakers": [
+"Thorsten Hans"
+],
+"track": "Expo Stage 2",
+"room": "Expo Stage 1 NE"
+},
+{
+"title": "Why your company needs a context graph, and how to build it",
+"speakers": [
+"Gil Feig"
+],
+"track": "Expo Stage 3",
+"room": "Expo Stage 2 NW"
+},
+{
+"title": "Warp: Building Self-Improving Agent Software Factories",
+"speakers": [
+"Suraj Gupta"
+],
+"room": "Expo Stage 3 SW"
+},
+{
+"title": "Natively Multimodal from Step Zero",
+"room": "Expo Stage 4 SE"
+},
+{
+"title": "Self-Improvement of Context, Harness, and Model Weights through Reflective Optimization",
+"speakers": [
+"Lakshya Agrawal"
+],
+"track": "Autoresearch",
+"room": "Main Stage"
+},
+{
+"title": "1,000 Agent Tasks in a Sandbox: What Breaks When LLMs Write and Run Code",
+"speakers": [
+"Kevin Orellana"
+],
+"track": "Sandbox & Platform Engineering",
+"room": "Track 1"
+},
+{
+"title": "From Manual Drones to Autonomous Multi-Agent Missions",
+"speakers": [
+"Suchet Bargoti"
+],
+"track": "Robotics & World Models",
+"room": "Track 2"
+},
+{
+"title": "Bringing Continual Learning into Enterprises",
+"speakers": [
+"Samuel Denton"
+],
+"track": "Memory & Continual Learning",
+"room": "Track 3"
+},
+{
+"title": "The Agentic Power User's Playbook: Tips and Tricks for Swarm-Style Agentic Development (continued 3)",
+"speakers": [
+"John Lindquist"
+],
+"track": "Workshops Day 3",
+"room": "Track 4"
+},
+{
+"title": "Ask YouTube \u2014 Open Q&A",
+"speakers": [
+"Mihnea Munteanu"
+],
+"track": "Evals",
+"room": "Track 5"
+},
+{
+"title": "Imagination Engineering",
+"speakers": [
+"Eve Bouffard"
+],
+"track": "Design Engineering",
+"room": "Track 6"
+},
+{
+"title": "Computer-Use 2.0: Agents Just Got Multi-Cursor",
+"speakers": [
+"Francesco Bonacci",
+"Dillon DuPont"
+],
+"track": "Computer Use",
+"room": "Track 7"
+},
+{
+"title": "MCP Apps - Extending the frontier",
+"speakers": [
+"Liad Yosef",
+"Ido Salomon"
+],
+"track": "Context Engineering",
+"room": "Track 8"
+},
+{
+"title": "LatchBio",
+"speakers": [
+"Kenny Workman"
+],
+"track": "Posttraining & Midtraining",
+"room": "Track 9"
+},
+{
+"title": "Power agents with Microsoft IQ",
+"speakers": [
+"Marco Casalaina"
+],
+"track": "Track M",
+"room": "Track M"
+},
+{
+"title": "From Tokenmaxxing to Trusted Throughput",
+"speakers": [
+"Mingsheng Hong"
+],
+"track": "AI-Native Enterprises",
+"room": "Leadership 1"
+},
+{
+"title": "I Let Agents Refactor My Codebase for 3 Weeks. Then I Read the Code.",
+"speakers": [
+"Keiji Kanazawa"
+],
+"track": "AI Architects: Tokenmaxxing",
+"room": "Leadership 2"
+},
+{
+"title": "Power agents with Microsoft IQ",
+"speakers": [
+"Ronak Chokshi"
+],
+"track": "Expo Stage 1",
+"room": "Expo Stage 1 NE"
+},
+{
+"title": "Beyond Code Generation: API Context for Agentic Engineering",
+"speakers": [
+"Kamalakannan Nandagopal"
+],
+"room": "Expo Stage 2 NW"
+},
+{
+"title": "Latency Is a Budget. Humanlike Is the Goal.",
+"speakers": [
+"Jesse Hall"
+],
+"room": "Expo Stage 3 SW"
+},
+{
+"title": "Your Stack Has a Latency Problem You Can\u2019t See",
+"room": "Expo Stage 4 SE"
+},
+{
+"title": "Autoresearch for Kernels",
+"speakers": [
+"Tejas Bhakta"
+],
+"track": "Autoresearch",
+"room": "Main Stage"
+},
+{
+"title": "The Next Trillion Users of the Internet Still Don't Have an Identity",
+"speakers": [
+"Adi Singh"
+],
+"track": "Sandbox & Platform Engineering",
+"room": "Track 1"
+},
+{
+"title": "Why Large? Tiny LMs & Agents on Edge/Robotics",
+"speakers": [
+"Cormac Brick"
+],
+"track": "Robotics & World Models",
+"room": "Track 2"
+},
+{
+"title": "Designing Agents (The Floor Is the Frontier)",
+"speakers": [
+"Ben Hylak"
+],
+"track": "Memory & Continual Learning",
+"room": "Track 3"
+},
+{
+"title": "Don't Write Skills, Train Models",
+"speakers": [
+"Brian Douglas",
+"John McBride"
+],
+"track": "Workshops Day 3",
+"room": "Track 4"
+},
+{
+"title": "Evals Driven-Development: Engineering a Mental Health AI Coach Ethically & Safely",
+"speakers": [
+"Akele Reed",
+"Dave Revere",
+"Doug Keller"
+],
+"track": "Evals",
+"room": "Track 5"
+},
+{
+"title": "The Missing Layer: Design Taste in AI Agents // Stop Letting Your Agents Ship Ugly UIs",
+"speakers": [
+"Hassan El Mghari"
+],
+"track": "Design Engineering",
+"room": "Track 6"
+},
+{
+"title": "Will AI predict people like we predict the weather? (alternate title \u201cA field guide to synthetic personas for market research\u201d)",
+"speakers": [
+"Ishan Anand"
+],
+"track": "Computer Use",
+"room": "Track 7"
+},
+{
+"title": "MCP Apps: Give the Model Data, Give the User a UI",
+"speakers": [
+"Dustin Mihalik"
+],
+"track": "Context Engineering",
+"room": "Track 8"
+},
+{
+"title": "Agents at Scale: Inside MiniMax's Model and the Infrastructure Behind It",
+"speakers": [
+"Olive Song",
+"Dan Fu"
+],
+"track": "Posttraining & Midtraining",
+"room": "Track 9"
+},
+{
+"title": "Agents Are Where Microservices Were in 2015. We're Making All the Same Mistakes.",
+"speakers": [
+"Roberto Milev",
+"Uday Kanagala"
+],
+"track": "AI-Native Enterprises",
+"room": "Leadership 1"
+},
+{
+"title": "Intelligent Model Routing: Frontier Performance Without Frontier Bills",
+"speakers": [
+"Tom\u00e1s Hernando Kofman"
+],
+"track": "Sandbox & Platform Engineering",
+"room": "Leadership 2"
+},
+{
+"title": "Inference performance as a competitive advantage",
+"speakers": [
+"Alex Campos",
+"Yunmo Koo"
+],
+"room": "Expo Stage 1 NE"
+},
+{
+"title": "Building an Agent Harness for the Business, Not the Builder",
+"speakers": [
+"Garrett Galow"
+],
+"room": "Expo Stage 2 NW"
+},
+{
+"title": "The Frontier Is Coming Home",
+"speakers": [
+"Dylan Couzon"
+],
+"room": "Expo Stage 3 SW"
+},
+{
+"title": "Continuous Offensive Security the only approach in an agent-first world",
+"speakers": [
+"Eli Cohen"
+],
+"room": "Expo Stage 4 SE"
+},
+{
+"title": "Autoresearch in the wild",
+"speakers": [
+"Roland Gavrilescu",
+"Julian Bright"
+],
+"track": "Autoresearch",
+"room": "Main Stage"
+},
+{
+"title": "Sandboxes Aren't Optional: Runtime Isolation Patterns for Coding Agents at Scale",
+"speakers": [
+"Robert Brennan"
+],
+"track": "Sandbox & Platform Engineering",
+"room": "Track 1"
+},
+{
+"title": "From Self-Driving Monorepo to Self-Driving Cars",
+"speakers": [
+"Amit Navindgi"
+],
+"track": "Robotics & World Models",
+"room": "Track 2"
+},
+{
+"title": "Lessons from Studying Every Memory System",
+"speakers": [
+"Shlok Khemani"
+],
+"track": "Memory & Continual Learning",
+"room": "Track 3"
+},
+{
+"title": "Don't Write Skills, Train Models (cont. 2/3)",
+"speakers": [
+"Brian Douglas"
+],
+"track": "Workshops Day 3",
+"room": "Track 4"
+},
+{
+"title": "Don't Ship Skills Without Evals",
+"speakers": [
+"Philipp Schmid"
+],
+"track": "Evals",
+"room": "Track 5"
+},
+{
+"title": "Generative UI... in Python?",
+"speakers": [
+"Jeremiah Lowin"
+],
+"track": "Design Engineering",
+"room": "Track 6"
+},
+{
+"title": "How Web Data Infrastructure Powers the Next Generation of AI",
+"speakers": [
+"Patricija \u017demaityt\u0117"
+],
+"track": "Computer Use",
+"room": "Track 7"
+},
+{
+"title": "MCP Tasks (async)/ Why the heck aren't any agents supporting MCP tasks/async?",
+"speakers": [
+"Cornelia Davis"
+],
+"track": "Context Engineering",
+"room": "Track 8"
+},
+{
+"title": "Benchmarks: The Good, the Bad, and the Ugly",
+"speakers": [
+"Ali Khial"
+],
+"track": "Posttraining & Midtraining",
+"room": "Track 9"
+},
+{
+"title": "Deploy agents to users in M365, Teams, and apps",
+"speakers": [
+"Ashu Joshi"
+],
+"track": "Track M",
+"room": "Track M"
+},
+{
+"title": "Agentic Sites: Building Hyper Personalized Websites",
+"speakers": [
+"Carlos Sanchez"
+],
+"track": "AI-Native Enterprises",
+"room": "Leadership 1"
+},
+{
+"title": "Inference is the New Training Loop: Architecting High-Reliability Agents and Continuous AI Systems",
+"speakers": [
+"David Corbitt"
+],
+"track": "Posttraining & Midtraining",
+"room": "Leadership 2"
+},
+{
+"title": "The Self-Improving OSS Agent Stack",
+"room": "Expo Stage 1 NE"
+},
+{
+"title": "AI Applications in a flash! No Dev Ops. Just code.",
+"speakers": [
+"Dean Qui\u00f1anola"
+],
+"room": "Expo Stage 2 NW"
+},
+{
+"title": "The Infinite Context Window Is a Myth: Context Engineering for AI Agents",
+"speakers": [
+"Elizabeth Fuentes Leone"
+],
+"room": "Expo Stage 3 SW"
+},
+{
+"title": "Vibe Code Safely: Introducing Gadgets",
+"room": "Expo Stage 4 SE"
+},
+{
+"title": "Autoresearch in a Multi-Agent AI Village",
+"speakers": [
+"Erina Karati",
+"Arunachalam Manikandan"
+],
+"track": "Autoresearch",
+"room": "Main Stage"
+},
+{
+"title": "Building ambitious software",
+"speakers": [
+"Jonathan Kelley"
+],
+"track": "Sandbox & Platform Engineering",
+"room": "Track 1"
+},
+{
+"title": "I gave an AI a body",
+"speakers": [
+"Cyrus Clarke"
+],
+"track": "Robotics & World Models",
+"room": "Track 2"
+},
+{
+"title": "LLM Knowledge Bases: a practical guide",
+"speakers": [
+"Ben Holmes"
+],
+"track": "Memory & Continual Learning",
+"room": "Track 3"
+},
+{
+"title": "Don't Write Skills, Train Models (cont. 3/3)",
+"speakers": [
+"Brian Douglas"
+],
+"track": "Workshops Day 3",
+"room": "Track 4"
+},
+{
+"title": "Everything Is a Rollout",
+"speakers": [
+"Alex Shaw",
+"Ryan Marten"
+],
+"track": "Evals",
+"room": "Track 5"
+},
+{
+"title": "One Designer + Al. Hundreds of Deliverables.",
+"speakers": [
+"Vincent Wendy"
+],
+"track": "Design Engineering",
+"room": "Track 6"
+},
+{
+"title": "The Universal Remote Control for AI",
+"speakers": [
+"Alex Hancock"
+],
+"track": "Context Engineering",
+"room": "Track 8"
+},
+{
+"title": "The Chief AI Officer: A framework for the emerging Swiss Army Knife of roles",
+"speakers": [
+"Rania Khalaf"
+],
+"track": "AI Architects: Tokenmaxxing",
+"room": "Leadership 1"
+},
+{
+"title": "The state of AI in software development: Insights across 400+ organizations",
+"speakers": [
+"Justin Reock"
+],
+"track": "AI Architects: Tokenmaxxing",
+"room": "Leadership 2"
+},
+{
+"title": "Modular: Taming the AI Hardware Cambrian Explosion",
+"speakers": [
+"Abdul Dakkak"
+],
+"room": "Expo Stage 1 NE"
+},
+{
+"title": "Building on the Codex Harness",
+"speakers": [
+"Dominik Kundel"
+],
+"room": "Expo Stage 2 NW"
+},
+{
+"title": "Stop Renting Intelligence: The Train-to-Deploy Loop for Specialized AI",
+"speakers": [
+"Jetashree Ravi"
+],
+"room": "Expo Stage 3 SW"
+},
+{
+"title": "Ray Actors, Vision Tokens, and the GIL: Engineering an SFT Data Pipeline That Keeps GPUs Busy",
+"speakers": [
+"Tarun Sunkaraneni"
+],
+"room": "Expo Stage 4 SE"
+},
+{
+"title": "Closing Keynote",
+"speakers": [
+"Addy Osmani"
+],
+"track": "Autoresearch",
+"room": "Main Stage"
+},
+{
+"title": "Trends in AI",
+"speakers": [
+"George Cameron",
+"Micah Hill-Smith"
+],
+"track": "Autoresearch",
+"room": "Main Stage"
+},
+{
+"title": "Closing Keynote",
+"speakers": [
+"Wei-Lin Chiang"
+],
+"track": "Autoresearch",
+"room": "Main Stage"
+},
+{
+"title": "Battlefield setup",
+"track": "Startup Battlefield",
+"room": "Networking Room"
+},
+{
+"title": "The 2026 State of AI Engineering",
+"speakers": [
+"Barr Yaron"
+],
+"track": "Harness Engineering",
+"room": "Main Stage"
+},
+{
+"title": "TCP and RDMA are Killing Inference Throughput; Homa can Fix It",
+"speakers": [
+"John Ousterhout"
+],
+"track": "Software Factories",
+"room": "Main Stage"
+},
+{
+"title": "The Unreasonable Effectiveness of Separating the Task from the Model",
+"speakers": [
+"Maxime Rivest",
+"Isaac Miller"
+],
+"track": "Harness Engineering",
+"room": "Main Stage"
+},
+{
+"title": "How Anthropic Builds: Lessons from Labs",
+"speakers": [
+"Mike Krieger",
+"swyx"
+],
+"track": "Harness Engineering",
+"room": "Main Stage"
+},
+{
+"title": "Thinner Agents on a Smarter Substrate: The Ontology-based Semantic Layer",
+"speakers": [
+"Emil Eifrem"
+],
+"track": "Graphs",
+"room": "Main Stage"
+},
+{
+"title": "Tokens Should Have Jobs",
+"speakers": [
+"Katelyn Lesse",
+"Angela Jiang"
+],
+"track": "Harness Engineering",
+"room": "Main Stage"
+},
+{
+"title": "Training Krea 2 - What matters in generative model training.",
+"speakers": [
+"Sangwu Lee"
+],
+"track": "Generative Media",
+"room": "Track 1"
+},
+{
+"title": "Designing Multimodal Collaborative Agents for Next-Gen Commerce",
+"speakers": [
+"Nidhi Kaushik Vyas"
+],
+"track": "Agentic Commerce",
+"room": "Track 2"
+},
+{
+"title": "ALPHALAB: Autonomous Multi-Agent Research Across Optimization Domains with Frontier LLMs",
+"speakers": [
+"Brendan Rappazzo"
+],
+"track": "AI in Finance",
+"room": "Track 3"
+},
+{
+"title": "State of the Union: Why Local, Why Now",
+"speakers": [
+"Nader Khalil",
+"Joseph Nelson",
+"Alex Cheema",
+"Ahmad Osman",
+"Matthew Berman"
+],
+"track": "Local AI",
+"room": "Track 4"
+},
+{
+"title": "CrabRAG: Why Automated Assistants Need Graph Memory, Not More Tokens",
+"speakers": [
+"Stephen Chin"
+],
+"track": "Graphs",
+"room": "Track 5"
+},
+{
+"title": "GTM Engineering: The Technical Bits",
+"speakers": [
+"Everett Berry"
+],
+"track": "AI in GTM",
+"room": "Track 6"
+},
+{
+"title": "From Ambient Documentation to Clinical Intelligence",
+"speakers": [
+"Chaitanya Asawa"
+],
+"track": "AI in Healthcare",
+"room": "Track 7"
+},
+{
+"title": "DeepSWE: expert code datasets",
+"speakers": [
+"Serena Ge"
+],
+"track": "Agentic Engineering",
+"room": "Track 8"
+},
+{
+"title": "Operating Distributed Inference Systems at Scale",
+"speakers": [
+"Nishant Gupta",
+"Naman Ahuja"
+],
+"track": "Inference",
+"room": "Track 9"
+},
+{
+"title": "Diagnosing agent failures in production",
+"speakers": [
+"Pamela Fox"
+],
+"track": "Track M",
+"room": "Track M"
+},
+{
+"title": "Building safe payment infrastructure for machine-to-machine commerce",
+"speakers": [
+"Jennifer Lee"
+],
+"track": "Agentic Commerce",
+"room": "Leadership 1"
+},
+{
+"title": "The Agent Behind the Curtain: Building the Oz Cloud Agent Platform",
+"speakers": [
+"Safia Abdalla"
+],
+"track": "AI Architects: AI Factories",
+"room": "Leadership 2"
+},
+{
+"title": "AI Engineering & Governance 2026 Trends",
+"speakers": [
+"Wallon Walusayi"
+],
+"track": "Expo Stage 1",
+"room": "Expo Stage 1 NE"
+},
+{
+"title": "Your Agent Can't Tell If It's Right",
+"speakers": [
+"Willem Pienaar"
+],
+"room": "Expo Stage 2 NW"
+},
+{
+"title": "No, That's Not a Software Factory",
+"speakers": [
+"Ryan Cooke"
+],
+"track": "Expo Stage 3",
+"room": "Expo Stage 3 SW"
+},
+{
+"title": "Vector Isn't Enough: Hybrid Search & Retrieval for AI Engineers",
+"room": "Expo Stage 4 SE"
+},
+{
+"title": "$100,000 AIE Startup Battlefield \u2014 presented by Hyperagent",
+"speakers": [
+"Howie Liu"
+],
+"track": "Startup Battlefield",
+"room": "Networking Room"
+},
+{
+"title": "The Agentic Product Development Organization",
+"speakers": [
+"Martin Harrysson",
+"Matt Linderman",
+"Prakhar Dixit"
+],
+"track": "CTO Circle",
+"room": "Leadership Lounge"
+},
+{
+"title": "MCPs, CLIs, and Skills: Choosing the Right Tooling Layer for Agentic Development",
+"speakers": [
+"Nikita Kothari"
+],
+"track": "Agentic Engineering",
+"room": "Main Stage"
+},
+{
+"title": "HTML Is All Agents Need",
+"speakers": [
+"James Russo"
+],
+"track": "Generative Media",
+"room": "Track 1"
+},
+{
+"title": "Why Your AI Agent Needs a Wallet: Agentic commerce on Arc with USDC and Nanopayments",
+"speakers": [
+"Harshal Bhangale"
+],
+"track": "Agentic Commerce",
+"room": "Track 2"
+},
+{
+"title": "Why Off-the-Shelf AI Doesn't Understand Money",
+"speakers": [
+"Udi Menkes"
+],
+"track": "AI in Finance",
+"room": "Track 3"
+},
+{
+"title": "State of the Union: Why Local, Why Now",
+"speakers": [
+"Nader Khalil",
+"Joseph Nelson",
+"Alex Cheema",
+"Ahmad Osman",
+"Matthew Berman"
+],
+"track": "Local AI",
+"room": "Track 4"
+},
+{
+"title": "Active Graph Agent Runtime (BabyAGI 4)",
+"speakers": [
+"Yohei Nakajima"
+],
+"track": "Graphs",
+"room": "Track 5"
+},
+{
+"title": "Reverse-Engineering the AI Buyer",
+"speakers": [
+"Aliisa Rosenthal"
+],
+"track": "AI in GTM",
+"room": "Track 6"
+},
+{
+"title": "Guardrails First: Engineering Member-Facing Health AI",
+"speakers": [
+"Rashi Agrawal"
+],
+"track": "AI in Healthcare",
+"room": "Track 7"
+},
+{
+"title": "Anthropic's CCA Exam as a Field-Guide for Agentic Engineering",
+"speakers": [
+"Frank Coyle"
+],
+"track": "Agentic Engineering",
+"room": "Track 8"
+},
+{
+"title": "Routing LLM Inference in Production: From Engine Signals to Policy",
+"speakers": [
+"Qianru Lao",
+"Lu Zhang"
+],
+"track": "Inference",
+"room": "Track 9"
+},
+{
+"title": "Tracing and debugging agents across systems with OpenTelemetry",
+"speakers": [
+"Chang Liu"
+],
+"track": "Track M",
+"room": "Track M"
+},
+{
+"title": "Tribal Dungeons of Global Shipping: AI Agents at Global Scale",
+"speakers": [
+"Dmitry Buykin"
+],
+"track": "AI-Native Enterprises",
+"room": "Leadership 1"
+},
+{
+"title": "FinOps for AI Agents: Who Spent All the Tokens?",
+"speakers": [
+"Tisha Chawla",
+"Susheem Koul"
+],
+"track": "AI Architects: AI Factories",
+"room": "Leadership 2"
+},
+{
+"title": "Beyond RAG: See a relational context engine reduce token burn",
+"speakers": [
+"Brandon Waselnuk"
+],
+"room": "Expo Stage 1 NE"
+},
+{
+"title": "ARIA, how we built autoresearch with autoresearch",
+"speakers": [
+"Zubin Aysola"
+],
+"room": "Expo Stage 2 NW"
+},
+{
+"title": "The Lethal Trifecta Is Already on Your Developers' Laptops",
+"speakers": [
+"Michael Patterson"
+],
+"room": "Expo Stage 3 SW"
+},
+{
+"title": "Your AI Agent Has No Nervous System",
+"speakers": [
+"Matt Gibiec"
+],
+"room": "Expo Stage 4 SE"
+},
+{
+"title": "Auth for Agents: Unblock Autonomous AI with auth.md",
+"speakers": [
+"Michael Grinich"
+],
+"track": "Agentic Engineering",
+"room": "Main Stage"
+},
+{
+"title": "Building an Agentic Video Editor for Mass Consumer",
+"speakers": [
+"Ekaterina Deyneka"
+],
+"track": "Generative Media",
+"room": "Track 1"
+},
+{
+"title": "When AI Agents Pay and Sellers Monetize: Building x402 Apps for Agentic Commerce on AWS",
+"speakers": [
+"Anil Nadiminti"
+],
+"track": "Agentic Commerce",
+"room": "Track 2"
+},
+{
+"title": "Let's integrate AI Agents in Event-Sourced Systems",
+"speakers": [
+"Divakar Kumar"
+],
+"track": "AI in Finance",
+"room": "Track 3"
+},
+{
+"title": "Demo: GLM 5.2 on DGX Station \u2014 Frontier Intelligence Under Your Desk",
+"speakers": [
+"Ahmad Osman"
+],
+"track": "Local AI",
+"room": "Track 4"
+},
+{
+"title": "Your Moat Is Your Data Model",
+"speakers": [
+"Mike Phipps"
+],
+"track": "Graphs",
+"room": "Track 5"
+},
+{
+"title": "AI in GTM at Notion",
+"speakers": [
+"Flora Liu"
+],
+"track": "AI in GTM",
+"room": "Track 6"
+},
+{
+"title": "Shipping AI to a Million Patients Without an A/B Test",
+"speakers": [
+"Jared Joselowitz"
+],
+"track": "AI in Healthcare",
+"room": "Track 7"
+},
+{
+"title": "Guide, Verify, Solve: The Engineering Discipline Agentic Development Demands",
+"speakers": [
+"Anirban Chatterjee"
+],
+"track": "Agentic Engineering",
+"room": "Track 8"
+},
+{
+"title": "Are LLM Performance Benchmarks Reliable?",
+"speakers": [
+"Ashok Chandrasekar",
+"Jason Kramberger"
+],
+"track": "Inference",
+"room": "Track 9"
+},
+{
+"title": "Benchmarking VS Code with VSC-Bench: How to measure agent performance",
+"speakers": [
+"Ross Wollman"
+],
+"track": "Track M",
+"room": "Track M"
+},
+{
+"title": "All the Things We Have to Do to Satisfy Your Insatiable Need for Tokens",
+"speakers": [
+"Daniel Kim",
+"Michelle Nguyen"
+],
+"track": "Inference",
+"room": "Leadership 1"
+},
+{
+"title": "What If Your Chip Design Team Moved Like a Single Body?",
+"speakers": [
+"Khaled Alashmouny",
+"Abduallah Mohamed"
+],
+"track": "AI Architects: AI Factories",
+"room": "Leadership 2"
+},
+{
+"title": "The Art of Building Verifiers for Computer Use Agents",
+"speakers": [
+"Miguel Gonz\u00e1lez Fern\u00e1ndez",
+"Corby Rosset"
+],
+"room": "Expo Stage 1 NE"
+},
+{
+"title": "Seeing the Plumbing: Profiling vLLM Speculative Decoding on NVIDIA Blackwell",
+"speakers": [
+"Sheilah Kirui"
+],
+"room": "Expo Stage 2 NW"
+},
+{
+"title": "Voice is the universal interface",
+"speakers": [
+"Kwindla Kramer",
+"Neil Zeghidour"
+],
+"room": "Expo Stage 3 SW"
+},
+{
+"title": "The Next Run Should Be Better",
+"speakers": [
+"Jake Broekhuizen"
+],
+"room": "Expo Stage 4 SE"
+},
+{
+"title": "Harness Engineering: Building the Production Cage for Powerful Domain Agents",
+"speakers": [
+"Mike Chambers"
+],
+"track": "Harness Engineering",
+"room": "Main Stage"
+},
+{
+"title": "The Next Game Engine Won't Have a Manual",
+"speakers": [
+"Arturo Nunez"
+],
+"track": "Generative Media",
+"room": "Track 1"
+},
+{
+"title": "x402 isn\u2019t good (yet)",
+"speakers": [
+"Jan Curn"
+],
+"track": "Agentic Commerce",
+"room": "Track 2"
+},
+{
+"title": "How Kepler Built Verifiable AI for Financial Services",
+"speakers": [
+"Vinoo Ganesh"
+],
+"track": "AI in Finance",
+"room": "Track 3"
+},
+{
+"title": "Local AI Demos",
+"track": "Local AI",
+"room": "Track 4"
+},
+{
+"title": "From Systems of Record to Systems of Context",
+"speakers": [
+"Omri Bruchim"
+],
+"track": "Graphs",
+"room": "Track 5"
+},
+{
+"title": "The Building Blocks of GTM Orchestration",
+"speakers": [
+"Arman Vaziri"
+],
+"track": "AI in GTM",
+"room": "Track 6"
+},
+{
+"title": "200 Million Patient Interactions Later: What the Generic Voice Stack Misses",
+"speakers": [
+"Vivek Muppalla"
+],
+"track": "AI in Healthcare",
+"room": "Track 7"
+},
+{
+"title": "Benchmarking Coding Agents on New vs Legacy Code bases",
+"speakers": [
+"Denys Linkov"
+],
+"track": "Agentic Engineering",
+"room": "Track 8"
+},
+{
+"title": "Vertical Mobility: Building an AI Inference Platform That Scales from MVP to Trillion-Parameter Workloads",
+"speakers": [
+"Rita Zhang",
+"Sitanshu Gupta"
+],
+"track": "Inference",
+"room": "Track 9"
+},
+{
+"title": "Design multi-agent systems that actually work",
+"speakers": [
+"Tina Manghnani"
+],
+"track": "Track M",
+"room": "Track M"
+},
+{
+"title": "Stop Model Shopping: Why Ownership Beats Choice in the Agent Stack",
+"speakers": [
+"Pranay Bhatia"
+],
+"track": "Inference",
+"room": "Leadership 1"
+},
+{
+"title": "Preferences > Benchmarks: Model Routing for How Teams Actually Build",
+"speakers": [
+"Archana Kamath",
+"Tyler Gillam"
+],
+"track": "AI Architects: AI Factories",
+"room": "Leadership 2"
+},
+{
+"title": "The Missing Layer in Agentic AI",
+"speakers": [
+"Giedrius Steimantas"
+],
+"room": "Expo Stage 1 NE"
+},
+{
+"title": "While You Were Generating: The Verification Gap Nobody Talked About",
+"speakers": [
+"Ali Adl-Tabatabai"
+],
+"room": "Expo Stage 2 NW"
+},
+{
+"title": "Move fast and (don\u2019t) break things",
+"speakers": [
+"Ben Dicken"
+],
+"room": "Expo Stage 3 SW"
+},
+{
+"title": "Agents That Forge Their Own Tools: Self-Modifying AI in the Wild",
+"speakers": [
+"Sandhya Subramani"
+],
+"room": "Expo Stage 4 SE"
+},
+{
+"title": "Latent Space Live: the Inference Inflection from First Principles",
+"speakers": [
+"swyx",
+"Rob Wachen"
+],
+"track": "Expo Stage 2",
+"room": "Expo Stage 2 NW"
+},
+{
+"title": "Loophole - Adversarial Agents To Stress Test Your Morality",
+"speakers": [
+"Brendan Rappazzo"
+],
+"track": "Harness Engineering",
+"room": "Main Stage"
+},
+{
+"title": "While my guitar gently speaks",
+"speakers": [
+"Todd Fisher"
+],
+"track": "Generative Media",
+"room": "Track 1"
+},
+{
+"title": "Agent Spending Without Controls: The Missing Infrastructure Layer for AI Pa\u2026",
+"speakers": [
+"Rodrigo Coelho",
+"Pranav Maheshwari"
+],
+"track": "Agentic Commerce",
+"room": "Track 2"
+},
+{
+"title": "Build for the Memo, Not the Demo \u2014 Notes from 200 Investment Committees",
+"speakers": [
+"Shawn Chan"
+],
+"track": "AI in Finance",
+"room": "Track 3"
+},
+{
+"title": "Local Models: Trust, Control, Optimization",
+"speakers": [
+"Carter Abdallah",
+"Vincent Weisser",
+"Lucas Atkins",
+"Chris Alexiuk"
+],
+"track": "Local AI",
+"room": "Track 4"
+},
+{
+"title": "AI : Learned Execution Graphs for Real-Time Anomaly Detection & Drift Classification in APIs",
+"speakers": [
+"Ritvik Pandya"
+],
+"track": "Graphs",
+"room": "Track 5"
+},
+{
+"title": "How Juries and Librarians Can Solve GTM's AI Trust Problem",
+"speakers": [
+"Alex Bauer"
+],
+"track": "AI in GTM",
+"room": "Track 6"
+},
+{
+"title": "Al is becoming the World's largest Relationship Therapist. We Can't Afford to Get it Wrong.",
+"speakers": [
+"Clay Cockrell",
+"Tony Fabrikant"
+],
+"track": "AI in Healthcare",
+"room": "Track 7"
+},
+{
+"title": "Codex, Behind the Harness",
+"speakers": [
+"Dominik Kundel"
+],
+"track": "Agentic Engineering",
+"room": "Track 8"
+},
+{
+"title": "What's New in Inference Engineering",
+"speakers": [
+"Philip Kiely"
+],
+"track": "Inference",
+"room": "Track 9"
+},
+{
+"title": "Evaluating and optimizing AI agents: from observability to continuous improvement",
+"speakers": [
+"Chang Liu"
+],
+"track": "Track M",
+"room": "Track M"
+},
+{
+"title": "From Zero to AI-Native: Scaling AI Across the Org",
+"speakers": [
+"Josh Leavitt"
+],
+"track": "AI-Native Enterprises",
+"room": "Leadership 1"
+},
+{
+"title": "Coding Agents Don't Scale Themselves. Neither Do Your Teams.The Rise of Agent Enablement.",
+"speakers": [
+"Patrick Debois"
+],
+"track": "AI Architects: AI Factories",
+"room": "Leadership 2"
+},
+{
+"title": "Trust, But Verify: Human-in-the-Loop for Agents That Actually Matter",
+"speakers": [
+"Michael Liendo"
+],
+"room": "Expo Stage 1 NE"
+},
+{
+"title": "YOLO Mode, Safely: microVM Sandboxes for Any Agent",
+"speakers": [
+"Rowan Christmas"
+],
+"room": "Expo Stage 2 NW"
+},
+{
+"title": "Your Model is Private. Your System Isn't.",
+"speakers": [
+"Joshua Mo"
+],
+"room": "Expo Stage 3 SW"
+},
+{
+"title": "Video Discovery for Agentic World-Model Training",
+"speakers": [
+"Rafael Levi"
+],
+"room": "Expo Stage 4 SE"
+},
+{
+"title": "\ud83c\udfb5 Every step you take, every call you make - the reliable agent stack",
+"speakers": [
+"Giselle van Dongen"
+],
+"track": "Harness Engineering",
+"room": "Main Stage"
+},
+{
+"title": "Voice agents with Realtime Video",
+"speakers": [
+"Lina Colucci"
+],
+"track": "Generative Media",
+"room": "Track 1"
+},
+{
+"title": "Teaching agents to pay",
+"speakers": [
+"Anna Spysz"
+],
+"track": "Agentic Commerce",
+"room": "Track 2"
+},
+{
+"title": "We Vetted 2,000 AI Skills Before They Reached Developers",
+"speakers": [
+"Lucas Palma"
+],
+"track": "AI in Finance",
+"room": "Track 3"
+},
+{
+"title": "Local Models: Trust, Control, Optimization",
+"speakers": [
+"Carter Abdallah",
+"Vincent Weisser",
+"Lucas Atkins",
+"Chris Alexiuk"
+],
+"track": "Local AI",
+"room": "Track 4"
+},
+{
+"title": "Why Agentic Systems Need Ontologies",
+"speakers": [
+"Frank Coyle"
+],
+"track": "Graphs",
+"room": "Track 5"
+},
+{
+"title": "How We Got LLMs to Recommend Our Open Source Library (Without Paying or Plug-ins)",
+"speakers": [
+"Christopher Burns"
+],
+"track": "AI in GTM",
+"room": "Track 6"
+},
+{
+"title": "Healthcare\u2019s Agent Bytecode: X12 as the Harness for AI Agents",
+"speakers": [
+"Vasant Kearney"
+],
+"track": "AI in Healthcare",
+"room": "Track 7"
+},
+{
+"title": "Multiplayer agentic engineering: enabling your whole team and your best agents to work together",
+"speakers": [
+"Arjun Singh"
+],
+"track": "Agentic Engineering",
+"room": "Track 8"
+},
+{
+"title": "Large clusters for small models",
+"speakers": [
+"Daniel Svonava"
+],
+"track": "Inference",
+"room": "Track 9"
+},
+{
+"title": "Blast Radius Zero: One\u2011Command OpenClaw Sandboxes in the Cloud",
+"speakers": [
+"Arun Sekhar"
+],
+"track": "Track M",
+"room": "Track M"
+},
+{
+"title": "Which AI startups actually land enterprise contracts? Lessons from evaluating 100+ AI startups at Millennium Management",
+"speakers": [
+"Brian Lewis"
+],
+"track": "AI-Native Enterprises",
+"room": "Leadership 1"
+},
+{
+"title": "Agent Frameworks Considered Harmful",
+"speakers": [
+"R\u00e9mi Louf"
+],
+"track": "Harness Engineering",
+"room": "Leadership 2"
+},
+{
+"title": "MCP doesn\u2019t suck \u2014 your agent does",
+"speakers": [
+"Jan Curn"
+],
+"room": "Expo Stage 2 NW"
+},
+{
+"title": "Everyone talks about document search, but what about results?",
+"speakers": [
+"George He"
+],
+"room": "Expo Stage 4 SE"
+},
+{
+"title": "We let an AI agent execute Bash and lived to talk about it",
+"speakers": [
+"Sarah Sanders"
+],
+"track": "Harness Engineering",
+"room": "Main Stage"
+},
+{
+"title": "Generative Video at the Speed of Light",
+"speakers": [
+"Keegan McCallum"
+],
+"track": "Generative Media",
+"room": "Track 1"
+},
+{
+"title": "The Agentic Commerce Stack",
+"speakers": [
+"Ahnaf Prio"
+],
+"track": "Agentic Commerce",
+"room": "Track 2"
+},
+{
+"title": "Your Finance Agent's Bottleneck Is You",
+"speakers": [
+"Ramana Siddanth Emani"
+],
+"track": "AI in Finance",
+"room": "Track 3"
+},
+{
+"title": "Compression at the Edge",
+"speakers": [
+"Chris Alexiuk",
+"Daniel Han",
+"Asma Beevi",
+"Merve Noyan",
+"Parth Sareen"
+],
+"track": "Local AI",
+"room": "Track 4"
+},
+{
+"title": "Video Has No Memory. Here's How We Built One.",
+"speakers": [
+"James Le"
+],
+"track": "Graphs",
+"room": "Track 5"
+},
+{
+"title": "Knowledge Systems: The New GTM Stack",
+"speakers": [
+"Jeffrey Wang"
+],
+"track": "AI in GTM",
+"room": "Track 6"
+},
+{
+"title": "Trading Desks to Clinical Trials: Parallels in Applied Vertical AI",
+"speakers": [
+"Ayush Bhardwaj"
+],
+"track": "AI in Healthcare",
+"room": "Track 7"
+},
+{
+"title": "Always-on agents run production without the on-call tax",
+"speakers": [
+"Justin Smith"
+],
+"track": "Agentic Engineering",
+"room": "Track 8"
+},
+{
+"title": "The Frontier AI Inference Cloud for Agents",
+"speakers": [
+"Byung-Gon (Gon) Chun"
+],
+"track": "Inference",
+"room": "Track 9"
+},
+{
+"title": "Operate agents safely at scale with enterprise governance",
+"speakers": [
+"Ashu Joshi"
+],
+"track": "Track M",
+"room": "Track M"
+},
+{
+"title": "Your Hero Agent Needs a Party",
+"speakers": [
+"Kunal Lanjewar"
+],
+"track": "AI-Native Enterprises",
+"room": "Leadership 1"
+},
+{
+"title": "Optimizing Open Models for Production Grade Inference",
+"speakers": [
+"Sujee Maniyam",
+"Dylan Bristot"
+],
+"room": "Expo Stage 1 NE"
+},
+{
+"title": "Improving AIE: Q&A and Feedback Session",
+"speakers": [
+"swyx"
+],
+"track": "Expo Stage 2",
+"room": "Expo Stage 2 NW"
+},
+{
+"title": "The Human Is an Async API",
+"speakers": [
+"Melanie Warrick"
+],
+"room": "Expo Stage 3 SW"
+},
+{
+"title": "No Memory, No Harness: Why the Database Is the Last Line of Defense",
+"speakers": [
+"Kay Malcolm"
+],
+"track": "Harness Engineering",
+"room": "Main Stage"
+},
+{
+"title": "Infra behind Krea 2 - How to train and serve at scale",
+"speakers": [
+"Gabriel Jorge Menezes"
+],
+"track": "Generative Media",
+"room": "Track 1"
+},
+{
+"title": "Your Agent Just Authorized What?!",
+"speakers": [
+"Jay Mok"
+],
+"track": "Agentic Commerce",
+"room": "Track 2"
+},
+{
+"title": "Simulation-Maxxing: How Nubank ships agents 20\u00d7 faster with simulations",
+"speakers": [
+"Shreya Rajpal",
+"Aman Gupta"
+],
+"track": "AI in Finance",
+"room": "Track 3"
+},
+{
+"title": "Compression at the Edge",
+"speakers": [
+"Chris Alexiuk",
+"Daniel Han",
+"Asma Beevi",
+"Merve Noyan",
+"Parth Sareen"
+],
+"track": "Local AI",
+"room": "Track 4"
+},
+{
+"title": "On-Device Agentic AI for the New York Times Games",
+"speakers": [
+"Shafik Quoraishee",
+"Joanne Song"
+],
+"track": "Graphs",
+"room": "Track 5"
+},
+{
+"title": "How AI Agents Let GTM Teams Scale",
+"speakers": [
+"Justin Joyce"
+],
+"track": "AI in GTM",
+"room": "Track 6"
+},
+{
+"title": "How to build an AI-Native Health Company",
+"speakers": [
+"Dan Feng"
+],
+"track": "AI in Healthcare",
+"room": "Track 7"
+},
+{
+"title": "Realtime multiplayer, automation, and you!",
+"speakers": [
+"Idan Gazit"
+],
+"track": "Agentic Engineering",
+"room": "Track 8"
+},
+{
+"title": "KV Cache-Aware Routing and P/D Disaggregation on Kubernetes: The Parts Public Benchmarks Don't Show",
+"speakers": [
+"Yuchen Fama",
+"Ashish Kamra"
+],
+"track": "Inference",
+"room": "Track 9"
+},
+{
+"title": "AI Agents Are Just Distributed Systems Now",
+"speakers": [
+"Salman Munaf"
+],
+"track": "AI-Native Enterprises",
+"room": "Leadership 1"
+},
+{
+"title": "Inside 847 Production Clinical AI Notes",
+"speakers": [
+"Sebastian Fox"
+],
+"track": "AI Architects: AI Factories",
+"room": "Leadership 2"
+},
+{
+"title": "Harness Engineering: The New Core Skill for Agentic Developers",
+"speakers": [
+"Dru Knox"
+],
+"room": "Expo Stage 1 NE"
+},
+{
+"title": "Small Claws Are Beautiful: Edge Agents with NanoClaw, Raspberry Pi, and Graph Memory",
+"speakers": [
+"Jeremy Adams"
+],
+"track": "Expo Stage 3",
+"room": "Expo Stage 3 SW"
+},
+{
+"title": "The Software Factory",
+"room": "Expo Stage 4 SE"
+},
+{
+"title": "How we Solved Agent Building",
+"speakers": [
+"Andrew Qu"
+],
+"track": "Harness Engineering",
+"room": "Main Stage"
+},
+{
+"title": "The Next Medium: Why Real-Time Interactive Video Changes Everything for Developers",
+"speakers": [
+"Ahmed Ahres"
+],
+"track": "Generative Media",
+"room": "Track 1"
+},
+{
+"title": "The End of the Static Screen: Architecting Intent-Driven UX with Agentic Orchestration",
+"speakers": [
+"Gus Iwanaga"
+],
+"track": "Agentic Commerce",
+"room": "Track 2"
+},
+{
+"title": "Skills are new features: Building Skill-Centric Harness for Agentic Products",
+"speakers": [
+"Yogendra Miraje"
+],
+"track": "AI in Finance",
+"room": "Track 3"
+},
+{
+"title": "Model Routing",
+"speakers": [
+"Nader Khalil",
+"Walden Yan",
+"Tanay Varshney",
+"Alex Atallah"
+],
+"track": "Local AI",
+"room": "Track 4"
+},
+{
+"title": "Citation Needed: Provenance for LLM-Built Knowledge Graphs",
+"speakers": [
+"Daniel Chalef"
+],
+"track": "Graphs",
+"room": "Track 5"
+},
+{
+"title": "Building GTM AI Agents: Lessons from Deploying to 6,000 Users",
+"speakers": [
+"Sait Izmit"
+],
+"track": "AI in GTM",
+"room": "Track 6"
+},
+{
+"title": "Don't be data poor",
+"speakers": [
+"Anuj Iravane"
+],
+"track": "AI in Healthcare",
+"room": "Track 7"
+},
+{
+"title": "Velocity Sickness: What Happens When Your Whole Team Gets 10x Faster",
+"speakers": [
+"Matt Dailey"
+],
+"track": "Agentic Engineering",
+"room": "Track 8"
+},
+{
+"title": "Two Bugs That Hid in Plain Sight: A vLLM Debugging Detective Story",
+"speakers": [
+"Asaf Gardin",
+"Yuval Belfer"
+],
+"track": "Inference",
+"room": "Track 9"
+},
+{
+"title": "The Signal Layer: What to Build When Anything Can Be Built",
+"speakers": [
+"Lena Hall"
+],
+"track": "AI-Native Enterprises",
+"room": "Leadership 1"
+},
+{
+"title": "Give the Agent a Budget, Not a Token",
+"speakers": [
+"Sachin Malhotra"
+],
+"track": "AI Architects: AI Factories",
+"room": "Leadership 2"
+},
+{
+"title": "Agent Memory Is a Solved Problem. Agent Learning Is Not.",
+"speakers": [
+"Karthik Ranganathan",
+"Heather Downing"
+],
+"room": "Expo Stage 1 NE"
+},
+{
+"title": "Improving AIE: Q&A and Feedback Session (repeat)",
+"speakers": [
+"swyx"
+],
+"track": "Expo Stage 2",
+"room": "Expo Stage 2 NW"
+},
+{
+"title": "An Interaction Is All You Need",
+"speakers": [
+"Ivan Leo"
+],
+"track": "Expo Stage 3",
+"room": "Expo Stage 3 SW"
+},
+{
+"title": "An AI Future Without the Lock-In",
+"speakers": [
+"Remy Guercio"
+],
+"room": "Expo Stage 4 SE"
+},
+{
+"title": "Agents Without Code: How Skills, YAML, and Filesystems Replaced Python",
+"speakers": [
+"Philipp Schmid"
+],
+"track": "Harness Engineering",
+"room": "Main Stage"
+},
+{
+"title": "Beyond the Lethal Trifecta: Agentic Commerce on the Open Internet at Machine Speed",
+"speakers": [
+"David Levine"
+],
+"track": "Agentic Commerce",
+"room": "Track 2"
+},
+{
+"title": "Wearing the Agent: Engineering a Family-and-Friends Personal Agent, from Group Chats to Glasses",
+"speakers": [
+"Sai Krishna Rallabandi"
+],
+"track": "AI in Finance",
+"room": "Track 3"
+},
+{
+"title": "Model Routing",
+"speakers": [
+"Nader Khalil",
+"Walden Yan",
+"Tanay Varshney",
+"Alex Atallah"
+],
+"track": "Local AI",
+"room": "Track 4"
+},
+{
+"title": "Why We Killed Our Multi-Agent Pipeline: Lessons From Pharma Commercial Intelligence",
+"speakers": [
+"Subbiah Sethuraman",
+"Abhilash Asokan"
+],
+"track": "Graphs",
+"room": "Track 5"
+},
+{
+"title": "The Death of Developer Advocates",
+"speakers": [
+"Stephanie Jarmak"
+],
+"track": "AI in GTM",
+"room": "Track 6"
+},
+{
+"title": "Why Your Enterprise Tech Stack Isn't Ready for AI Agents - And What to Build Instead",
+"speakers": [
+"Christopher Lovejoy",
+"Saul Howard"
+],
+"track": "AI in Healthcare",
+"room": "Track 7"
+},
+{
+"title": "Open Source Is Dead. Long Live Open Source.",
+"speakers": [
+"Saoud Rizwan"
+],
+"track": "Agentic Engineering",
+"room": "Track 8"
+},
+{
+"title": "Weight Folding, CUDA Streams, and the Bug That Made My Model Speak Backwards",
+"speakers": [
+"Filip Makraduli"
+],
+"track": "Inference",
+"room": "Track 9"
+},
+{
+"title": "Tell the Robot What You Want",
+"speakers": [
+"Sandhya Subramani"
+],
+"track": "AI-Native Enterprises",
+"room": "Leadership 1"
+},
+{
+"title": "Taking Reinforcement Learning Cross Datacenter",
+"speakers": [
+"Nan Jiang"
+],
+"room": "Expo Stage 1 NE"
+},
+{
+"title": "Dashboards are Dead",
+"speakers": [
+"Sarah\u00a0Simionescu"
+],
+"room": "Expo Stage 2 NW"
+},
+{
+"title": "Closing Keynote \u2014 Theo Browne",
+"speakers": [
+"Theo Browne"
+],
+"track": "Main Stage",
+"room": "Main Stage"
+},
+{
+"title": "Closing Keynote: Garry Tan",
+"speakers": [
+"Garry Tan"
+],
+"track": "Main Stage",
+"room": "Main Stage"
+},
+{
+"title": "Startup Battlefield",
+"speakers": [
+"Howie Liu",
+"Joshua Xu",
+"swyx"
+],
+"track": "Main Stage",
+"room": "Main Stage"
+}
+]
